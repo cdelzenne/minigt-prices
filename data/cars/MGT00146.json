@@ -1,91 +1,119 @@
 {
+  "checkedAt": "2026-11-16",
   "code": "MGT00146",
+  "excluded": [
+    {
+      "label": "BT Diecast, MGT00146, $29.99, out of stock (re-checked 16 Nov)",
+      "reason": "exact code, but the page shows '$' without saying which dollar",
+      "url": "https://btdiecast.com/product/mini-gt-mgt00146/"
+    },
+    {
+      "label": "HobbyDigi (HK), MGT00146-CS, HK$299.90",
+      "reason": "different code (-CS), not the regular MGT00146",
+      "url": "https://www.hobbydigi.com/en_us/tarmac-works-x-tsm-mini-gt-collab64-1-64-exclusive-limited-diecast-model-car-lb-works-lamborghini-huracan-gt-magic-green-right-hand-drive"
+    },
+    {
+      "label": "Diecast Enthusiast, CHASE Huracan GT Magic Green, US$44.99, sold out",
+      "reason": "titled as a chase with no code; the doc does not list a chase for this car",
+      "url": "https://diecastenthusiast.com/products/in-stock-chase-mini-gt-tarmac-lb-works-lamborghini-huracan-gt-magic-green-1-64"
+    },
+    {
+      "label": "Carousell SG, #MGT146-DS sealed box version, S$160",
+      "reason": "different code (-DS, sealed box release), not the regular blister",
+      "url": "https://www.carousell.sg/p/sealed-box-version-mini-gt-×-tarmac-works-lb★works-lamborghini-huracán-gt-magic-green-mgt146-ds-1453662211/"
+    },
+    {
+      "label": "Carousell SG, #146 and #145 Magic Green, S$250",
+      "reason": "two-car bundle",
+      "url": "https://www.carousell.sg/p/mini-gt-lb-works-magic-green-146-and-145-1397856506/"
+    },
+    {
+      "label": "eBay (seller in Indonesia), Huracan GT Magic Green, US$65 + US$25 shipping, used, sold 6 Sep",
+      "reason": "no code or drive side shown; used, outer box only; already sold (re-confirmed sold on 1 Nov)",
+      "url": "https://www.ebay.de/itm/355693439384"
+    },
+    {
+      "label": "Carousell SG, S$155, brand new #146 LHD blister",
+      "reason": "left-hand-drive version (MGT00146-L), not the exact code MGT00146",
+      "url": "https://www.carousell.sg/p/last-piece-mini-gt-lamborghini-lbwk-lb-works-lamborghini-huracan-gt-magic-green-146-lhd-version-1-64-blister-brand-new-in-box-vhtf-rare-1366116475/"
+    },
+    {
+      "label": "eBay US/DE item 157049704055 and eBay DE item 365786872862 (search results for MGT00146 Magic Green)",
+      "reason": "pages could not be opened on 1 Nov, 8 Nov or 16 Nov; code, drive side and price unverified",
+      "url": "https://www.ebay.com/itm/157049704055"
+    },
+    {
+      "label": "Tokopedia (Garing's Toys), Mini GT LBWORKS Lamborghini Huracan GT Magic Green",
+      "reason": "page needs JavaScript and returned no content on 1 Nov or 8 Nov; code, drive side, condition and price unverified",
+      "url": "https://www.tokopedia.com/garingtoys/mini-gt-lbworks-lamborghini-huracan-gt-magic-green"
+    },
+    {
+      "label": "CLDC Store, 'Tarmac Works x Mini GT 1:64 Lamborghini Huracán GT Magic Green (MGT00146)' (search result)",
+      "reason": "exact code in title, but the page blocks automated reading (16 Nov); price, currency and stock unverified",
+      "url": "https://cldc.store/products/tarmac-works-x-mini-gt-1-64-lamborghini-huracan-gt-magic-green-mgt00146-diecast-car-model-available-on-sep-2020-pre-order-item"
+    },
+    {
+      "label": "HobbySearch (JP), Huracan GT Magic Green Tarmac Works Limited, LHD (10700151) and RHD (10700150) (search results)",
+      "reason": "pages could not be opened on 16 Nov; code, price and stock unverified",
+      "url": "https://www.1999.co.jp/eng/10700151"
+    },
+    {
+      "label": "HobbyDigi (HK), Huracán GT Magic Green LHD (search result)",
+      "reason": "page could not be opened on 16 Nov; price unverified",
+      "url": "https://www.hobbydigi.com/en_us/tarmac-works-x-tsm-mini-gt-1-64-exclusive-diecast-model-car-lb-e2-98-85works-lamborghini-hurac-c3-a1n-gt-magic-green-lhd-left-hand-drive"
+    }
+  ],
+  "fx": "1 USD = 7.8456 HKD, 1 GBP = 10.3690 HKD (XE mid-market, 16 Nov 2026); M&J Toys row recomputed at this rate from its 18 Oct USD price",
   "name": "LB★WORKS Lamborghini Huracán GT Magic Green — Tarmac Works x Mini GT collab (2020)",
-  "checkedAt": "2026-11-08",
+  "notes": "This car was sold as MGT00146-L (left-hand drive) and MGT00146-R (right-hand drive). Retail is a close match from both until the drive side is confirmed. Re-checked 16 Nov: M&J Toys still could not be opened (fourth run in a row; price from 18 Oct) and HobbyDigi could not be opened (price from 8 Nov). Added Modelmatic (UK, SKU MGT00146-TM, LHD/RHD options, £19.99, sold out) as a close match.",
   "photo": {
-    "isBox": true,
     "caption": "Box and car (LHD version)",
+    "id": "e72cc3e01ca1f16baa515108d4cdd3d1",
+    "isBox": true,
+    "source": "Model Cars Houston",
     "sourceUrl": "https://www.modelcarshouston.com/products/lb-e2-98-85works-lamborghini-huracan-gt-magic-green-lhd-version",
-    "source": "Model Cars Houston"
+    "url": "/_blob/e72cc3e01ca1f16baa515108d4cdd3d1"
   },
+  "resale": [],
+  "resaleNote": "Re-checked 16 Nov: no resale listing shows the exact code MGT00146. A Carousell SG listing of the LHD blister (S$155) is excluded as the -L version. eBay (ebay.com/ebay.de) and Carousell pages for this car could not be opened on 16 Nov.",
+  "resaleRange": null,
+  "retail": [],
   "retailClose": [
     {
-      "shop": "M&J Toys (US distributor, MSRP) — MGT00146-L, LHD",
+      "hkd": 180.37,
       "price": "US$22.99",
-      "hkd": 180.25,
-      "status": "Out of stock (arrived sold out) — could not be re-opened 25 Oct, 1 Nov or 8 Nov; price from 18 Oct",
+      "shop": "M&J Toys (US distributor, MSRP) — MGT00146-L, LHD",
+      "status": "Out of stock (arrived sold out) — could not be re-opened 25 Oct, 1 Nov, 8 Nov, 16 Nov; price from 18 Oct",
       "url": "https://mjtoysinc.com/product/mini-gt-164-tarmac-works-exclusive-lb-works-lamborghini-huracan-gt-lhd-special-magic-green-c"
     },
     {
-      "shop": "Model Cars Houston (US) — MGT00146-L, LHD",
+      "hkd": 156.83,
       "price": "US$19.99",
-      "hkd": 156.73,
+      "shop": "Model Cars Houston (US) — MGT00146-L, LHD",
       "status": "Sold out",
       "url": "https://www.modelcarshouston.com/products/lb-e2-98-85works-lamborghini-huracan-gt-magic-green-lhd-version"
     },
     {
-      "shop": "HobbyDigi (HK) — MGT00146-R, RHD",
-      "price": "HK$119.90",
       "hkd": 119.9,
-      "status": "Stock not shown",
+      "price": "HK$119.90",
+      "shop": "HobbyDigi (HK) — MGT00146-R, RHD",
+      "status": "Stock not shown — could not be re-opened 16 Nov; price from 8 Nov",
       "url": "https://www.hobbydigi.com/en_us/tarmac-works-x-tsm-mini-gt-1-64-exclusive-diecast-model-car-lb-e2-98-85works-lamborghini-hurac-c3-a1n-gt-magic-green-rhd-right-hand-drive"
     },
     {
-      "shop": "HobbyLink Japan — MGT00146-R, RHD",
+      "hkd": 139.97,
       "price": "US$17.84 (was US$19.82)",
-      "hkd": 139.87,
+      "shop": "HobbyLink Japan — MGT00146-R, RHD",
       "status": "Discontinued",
       "url": "https://www.hlj.com/1-64-scale-lb-works-lamborghini-huracan-gt-magic-green-tarmac-works-limited-edition-right-hand-drive-mngmgt00146-r"
+    },
+    {
+      "hkd": 207.28,
+      "price": "£19.99",
+      "shop": "Modelmatic (UK) — listed as MGT00146-TM, LHD and RHD options",
+      "status": "Sold out (both options)",
+      "url": "https://modelmatic.uk/products/lb-works-lamborghini-huracan-gt-magic-green"
     }
   ],
-  "resaleNote": "Re-checked 8 Nov: no resale listing shows the exact code MGT00146. A Carousell SG listing of the LHD blister (S$155) is excluded as the -L version. eBay (ebay.com/ebay.de) and Tokopedia pages for this car could not be opened on 8 Nov.",
-  "excluded": [
-    {
-      "label": "BT Diecast, MGT00146, $29.99, out of stock (re-checked 8 Nov)",
-      "url": "https://btdiecast.com/product/mini-gt-mgt00146/",
-      "reason": "exact code, but the page shows '$' without saying which dollar"
-    },
-    {
-      "label": "HobbyDigi (HK), MGT00146-CS, HK$299.90",
-      "url": "https://www.hobbydigi.com/en_us/tarmac-works-x-tsm-mini-gt-collab64-1-64-exclusive-limited-diecast-model-car-lb-works-lamborghini-huracan-gt-magic-green-right-hand-drive",
-      "reason": "different code (-CS), not the regular MGT00146"
-    },
-    {
-      "label": "Diecast Enthusiast, CHASE Huracan GT Magic Green, US$44.99, sold out",
-      "url": "https://diecastenthusiast.com/products/in-stock-chase-mini-gt-tarmac-lb-works-lamborghini-huracan-gt-magic-green-1-64",
-      "reason": "titled as a chase with no code; the doc does not list a chase for this car"
-    },
-    {
-      "label": "Carousell SG, #MGT146-DS sealed box version, S$160",
-      "url": "https://www.carousell.sg/p/sealed-box-version-mini-gt-×-tarmac-works-lb★works-lamborghini-huracán-gt-magic-green-mgt146-ds-1453662211/",
-      "reason": "different code (-DS, sealed box release), not the regular blister"
-    },
-    {
-      "label": "Carousell SG, #146 and #145 Magic Green, S$250",
-      "url": "https://www.carousell.sg/p/mini-gt-lb-works-magic-green-146-and-145-1397856506/",
-      "reason": "two-car bundle"
-    },
-    {
-      "label": "eBay (seller in Indonesia), Huracan GT Magic Green, US$65 + US$25 shipping, used, sold 6 Sep",
-      "url": "https://www.ebay.de/itm/355693439384",
-      "reason": "no code or drive side shown; used, outer box only; already sold (re-confirmed sold on 1 Nov)"
-    },
-    {
-      "label": "Carousell SG, S$155, brand new #146 LHD blister",
-      "url": "https://www.carousell.sg/p/last-piece-mini-gt-lamborghini-lbwk-lb-works-lamborghini-huracan-gt-magic-green-146-lhd-version-1-64-blister-brand-new-in-box-vhtf-rare-1366116475/",
-      "reason": "left-hand-drive version (MGT00146-L), not the exact code MGT00146"
-    },
-    {
-      "label": "eBay US/DE item 157049704055 and eBay DE item 365786872862 (search results for MGT00146 Magic Green)",
-      "url": "https://www.ebay.com/itm/157049704055",
-      "reason": "pages could not be opened on 1 Nov or 8 Nov; code, drive side and price unverified"
-    },
-    {
-      "label": "Tokopedia (Garing's Toys), Mini GT LBWORKS Lamborghini Huracan GT Magic Green",
-      "url": "https://www.tokopedia.com/garingtoys/mini-gt-lbworks-lamborghini-huracan-gt-magic-green",
-      "reason": "page needs JavaScript and returned no content on 1 Nov or 8 Nov; code, drive side, condition and price unverified"
-    }
-  ],
-  "fx": "1 USD = 7.8403 HKD (XE mid-market, 8 Nov 2026); M&J Toys row recomputed at the same rate from its 18 Oct USD price",
-  "notes": "This car was sold as MGT00146-L (left-hand drive) and MGT00146-R (right-hand drive). Retail is a close match from both until the drive side is confirmed. Re-checked 8 Nov: the M&J Toys page still could not be opened (third run in a row); price from 18 Oct. Other close-match prices and statuses unchanged."
+  "retailRange": null
 }

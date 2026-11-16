@@ -1,135 +1,172 @@
 {
+  "checkedAt": "2026-11-16",
   "code": "MGT01052-CH",
-  "name": "Porsche 911 GT3 R #77 AO Racing \"Roxy\" 2024 IMSA Road America (-CH version, priced as MGT01052-L)",
-  "checkedAt": "2026-11-08",
-  "photo": {
-    "isBox": false,
-    "caption": "Mini GT prototype photo, regular car (no box photo found)",
-    "sourceUrl": "https://redlinediecast.com.au/products/pre-order-mini-gt-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-mgt01052-l",
-    "source": "Redline Diecast"
-  },
-  "retail": [
+  "excluded": [
     {
-      "shop": "Redline Diecast (AU)",
-      "price": "A$79.99",
-      "hkd": 430.56,
-      "status": "Sold out (pre-order listing)",
-      "url": "https://redlinediecast.com.au/products/pre-order-mini-gt-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-mgt01052-l"
+      "label": "MGT01052-BL at Model Cars Houston, US$19.99, sold out",
+      "reason": "MiJo blister version",
+      "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america"
     },
     {
-      "shop": "Miniature Collectables (AU)",
-      "price": "A$77.00",
-      "hkd": 414.47,
-      "status": "Sold out (pre-order listing)",
-      "url": "https://www.miniaturecollectables.au/products/porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-1052"
+      "label": "MGT01052-BL at Hanz Driven, US$32.00, sold out",
+      "reason": "MiJo blister version",
+      "url": "https://hanzdriven.com/en-us/products/pre-order-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-mini-gt-1-64-scale"
     },
     {
-      "shop": "Hobbyco (AU), SKU shown as MGT01052L",
-      "price": "A$30.99",
-      "hkd": 166.81,
-      "status": "Sold out (notify me when available)",
-      "url": "https://www.hobbyco.com.au/products/1-64-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america"
+      "label": "Toronto Motorsports, C$49.99 blister / C$69.99 standard, in stock",
+      "reason": "SKU shown only as MGT01052, without the -L suffix",
+      "url": "https://tomotorsports.com/products/2024-porsche-911-gt3-r-ao-racing-roxy-77-andlauer-heinrich-imsa-road-america-164-scale-by-minigt-mgt01052"
     },
     {
-      "shop": "Grand Prix Models (UK)",
-      "price": "£19.95",
-      "hkd": 208.89,
-      "status": "Not in stock; available to order (6-8 weeks)",
-      "url": "https://www.grandprixmodels.com/mgt01052-l-porsche-911-gt3r-26th-road-america-2024-77-ao-racing-roxy-164-diecast.aspx"
+      "label": "eBay US, US$32.99, out of stock (188 sold)",
+      "reason": "listed as MGT01052 without the -L suffix",
+      "url": "https://www.ebay.com/itm/188042449315"
+    },
+    {
+      "label": "eBay US, US$40.00 boxed and US$51.00 carded",
+      "reason": "listed as #1052, no catalogue suffix",
+      "url": "https://www.ebay.com/itm/137027516204"
+    },
+    {
+      "label": "LiveCarModel, US$59.95",
+      "reason": "catalogue number not shown",
+      "url": "https://livecarmodel.com/products/1-64-mini-gt-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-car-model.html"
+    },
+    {
+      "label": "Weye Model Cars, $19.99 (currency not named), sold out",
+      "reason": "SKU MIN164PE03, no Mini GT suffix shown; currency ambiguous",
+      "url": "https://weyemodelcars.com/product/pre-order-mini-gt-164-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america/"
+    },
+    {
+      "label": "eBay.de search, ~25 Road America listings EUR 26.92-128.15 (re-checked 8 Nov)",
+      "reason": "titles show only MGT01052, #1052, 01052, MGT0105 or MGT01052-BL; none with -CH (the single -L listing is counted under resale)",
+      "url": "https://www.ebay.de/shop/mini-gt-roxy"
+    },
+    {
+      "label": "Weye Model Cars (second listing), $29.99, 'only 3 left'",
+      "reason": "MPN shown as MGT01052 without -L suffix; currency not explicitly named",
+      "url": "https://weyemodelcars.com/?p=24269"
+    },
+    {
+      "label": "FINN.no (NO) marketplace listing, #1052 Roxy, price not shown",
+      "reason": "only #1052 shown, no suffix; no price readable",
+      "url": "https://www.finn.no/recommerce/forsale/item/453558921"
+    },
+    {
+      "label": "eBay.de, MINI GT ROXY Porsche 911 GT3 R #77 Road America, US$34.99, sold 21 Aug (109 sold)",
+      "reason": "no MPN / catalogue suffix shown",
+      "url": "https://www.ebay.de/itm/406708676672"
+    },
+    {
+      "label": "eBay.fr, NEW AO Racing IMSA Roxy PINK Mini GT Porsche 911 GT3 R #77, US$34.56, sold 25 Aug",
+      "reason": "no MPN / catalogue suffix shown",
+      "url": "https://www.ebay.fr/itm/406965333370"
+    },
+    {
+      "label": "Pacifiko (GT), Q895.00, in stock, new",
+      "reason": "catalogue number shown only as MGT01052, no -L suffix",
+      "url": "https://pacifiko.com/compras-en-linea/mini-gt-911-gt3-r-77-ao-racing-2024-im-sa-road-america-limited-edition-1-64-diecast-model-car-mgt01052&pid=YThjZjBiND"
+    },
+    {
+      "label": "MGT01052-BL at Hanz Driven (second listing), $33.00 (currency not named), sold out",
+      "reason": "MiJo blister version",
+      "url": "https://www.hanzdriven.com/en-us/collections/1-64-scale-models/products/pre-order-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-americamini-gt-1-64-scale"
+    },
+    {
+      "label": "eBay.de (UK seller), sealed, title shows MGT01052-L, EUR 49.20 + EUR 26.49 shipping",
+      "reason": "seen only on an eBay.de search page; item page could not be opened, so not counted (owner to confirm)",
+      "url": "https://www.ebay.de/shop/mini-gt-roxy"
+    },
+    {
+      "label": "eBay US, US$45.99 (was US$49.99) + US$5.75 shipping, new, active (964 sold)",
+      "reason": "MPN shown as MGT001052 / #1052, no -L suffix",
+      "url": "https://www.ebay.com/itm/188042490254"
+    },
+    {
+      "label": "Unknown Comic Books (US), US$27.99 sale price, pre-order",
+      "reason": "catalogue number not shown",
+      "url": "https://unknowncomicbooks.com/products/pre-order-mini-gt-porsche-911-gt3-r-77-ao-racing-roxy-imsa-road-america-2024-1-64"
+    },
+    {
+      "label": "Superhero Toy Store (IN), no price, unavailable",
+      "reason": "no catalogue code or price shown",
+      "url": "https://www.superherotoystore.com/products/porche-911-gt3-r-77-2024-imsa-road-america-ao-racing-by-mini-gt-in-india"
     }
   ],
+  "fx": "1 AUD = 5.3146 HKD, 1 GBP = 10.3690 HKD, 1 CZK = 0.35419 HKD (XE mid-market, 16 Nov 2026)",
+  "name": "Porsche 911 GT3 R #77 AO Racing \"Roxy\" 2024 IMSA Road America (-CH version, priced as MGT01052-L)",
+  "notes": "Base model on the official Mini GT site: https://minigt.tsm-models.com/index.php?action=product-detail&id=1845. Re-checked 16 Nov: all 4 retail pages re-opened, prices unchanged, none in stock (Grand Prix Models still takes orders, 6-8 weeks). Added 2 exact-code shops: JR Collectibles (CZ) and Anthony's Diecasts (AU), both sold out.",
+  "photo": {
+    "caption": "Mini GT prototype photo, regular car (no box photo found)",
+    "id": "e6a03aab0252be93afc946708da15f8c",
+    "isBox": false,
+    "source": "Redline Diecast",
+    "sourceUrl": "https://redlinediecast.com.au/products/pre-order-mini-gt-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-mgt01052-l",
+    "url": "/_blob/e6a03aab0252be93afc946708da15f8c"
+  },
   "resale": [
     {
-      "shop": "eBay UK (new, sealed box, MPN MGT01052-L)",
+      "hkd": 407.81,
       "price": "£39.33",
-      "hkd": 411.81,
+      "shop": "eBay UK (new, sealed box, MPN MGT01052-L)",
       "status": "Sold 9 Oct (ended listing; price incl. £1.83 buyer protection fee)",
       "url": "https://www.ebay.co.uk/itm/287628419148"
     }
   ],
-  "resaleNote": "Priced as MGT01052-L at the owner's request. Re-checked 8 Nov: still no listing found under MGT01052-CH. Counted: the eBay UK sold price from 9 Oct (ended listing, exact code MGT01052-L). An active eBay.de listing titled MGT01052-L at EUR 49.20 was seen only on a search page (item page blocked), so it is listed under excluded, not counted. Many other eBay.de listings show only MGT01052 / #1052 / -BL.",
+  "resaleNote": "Priced as MGT01052-L at the owner's request. Re-checked 16 Nov: still no listing found under MGT01052-CH. Counted: the eBay UK sold price from 9 Oct (ended listing, exact code MGT01052-L). The eBay.de listing titled MGT01052-L (EUR 49.20) is still only known from a search page and stays excluded. Other eBay listings show only MGT01052 / MGT001052 / #1052 / -BL.",
   "resaleRange": {
-    "low": 411.81,
-    "high": 411.81,
-    "label": "-L, 1 eBay sold price"
+    "high": 407.81,
+    "label": "-L, 1 eBay sold price",
+    "low": 407.81
   },
-  "excluded": [
+  "retail": [
     {
-      "label": "MGT01052-BL at Model Cars Houston, US$19.99, sold out",
-      "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america",
-      "reason": "MiJo blister version"
+      "hkd": 164.7,
+      "price": "A$30.99",
+      "shop": "Hobbyco (AU), SKU shown as MGT01052L",
+      "status": "Sold out (notify me when available)",
+      "url": "https://www.hobbyco.com.au/products/1-64-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america"
     },
     {
-      "label": "MGT01052-BL at Hanz Driven, US$32.00, sold out",
-      "url": "https://hanzdriven.com/en-us/products/pre-order-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-mini-gt-1-64-scale",
-      "reason": "MiJo blister version"
+      "shop": "JR Collectibles (CZ)",
+      "price": "486,00 Kč (shipping extra)",
+      "hkd": 172.14,
+      "status": "Sold out (pre-order, ETA 31/12/2025)",
+      "url": "https://jrcollectibles.eu/cs/products/pre-order-mini-gt-porsche-911-992-gt3-r-77-ao-racing-road-america-2024"
     },
     {
-      "label": "Toronto Motorsports, C$49.99 blister / C$69.99 standard, in stock",
-      "url": "https://tomotorsports.com/products/2024-porsche-911-gt3-r-ao-racing-roxy-77-andlauer-heinrich-imsa-road-america-164-scale-by-minigt-mgt01052",
-      "reason": "SKU shown only as MGT01052, without the -L suffix"
+      "hkd": 206.86,
+      "price": "£19.95",
+      "shop": "Grand Prix Models (UK)",
+      "status": "Not in stock; available to order (6-8 weeks)",
+      "url": "https://www.grandprixmodels.com/mgt01052-l-porsche-911-gt3r-26th-road-america-2024-77-ao-racing-roxy-164-diecast.aspx"
     },
     {
-      "label": "eBay US, US$32.99, out of stock (188 sold)",
-      "url": "https://www.ebay.com/itm/188042449315",
-      "reason": "listed as MGT01052 without the -L suffix"
+      "shop": "Anthony's Diecasts (AU), SKU MGT01052-L (page also lists a Blister option)",
+      "price": "A$39.99",
+      "hkd": 212.53,
+      "status": "Sold out (Box and Blister both sold out)",
+      "url": "https://anthonysdiecasts.com.au/products/pre-order-1-64-2024-imsa-road-america-77-roxy-porsche-911-gt3-r-mini-gt"
     },
     {
-      "label": "eBay US, US$40.00 boxed and US$51.00 carded",
-      "url": "https://www.ebay.com/itm/137027516204",
-      "reason": "listed as #1052, no catalogue suffix"
+      "hkd": 409.22,
+      "price": "A$77.00",
+      "shop": "Miniature Collectables (AU)",
+      "status": "Sold out (pre-order listing)",
+      "url": "https://www.miniaturecollectables.au/products/porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-1052"
     },
     {
-      "label": "LiveCarModel, US$59.95",
-      "url": "https://livecarmodel.com/products/1-64-mini-gt-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-car-model.html",
-      "reason": "catalogue number not shown"
-    },
-    {
-      "label": "Weye Model Cars, $19.99 (currency not named), sold out",
-      "url": "https://weyemodelcars.com/product/pre-order-mini-gt-164-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america/",
-      "reason": "SKU MIN164PE03, no Mini GT suffix shown; currency ambiguous"
-    },
-    {
-      "label": "eBay.de search, ~25 Road America listings EUR 26.92-128.15 (re-checked 8 Nov)",
-      "url": "https://www.ebay.de/shop/mini-gt-roxy",
-      "reason": "titles show only MGT01052, #1052, 01052, MGT0105 or MGT01052-BL; none with -CH (the single -L listing is counted under resale)"
-    },
-    {
-      "label": "Weye Model Cars (second listing), $29.99, 'only 3 left'",
-      "url": "https://weyemodelcars.com/?p=24269",
-      "reason": "MPN shown as MGT01052 without -L suffix; currency not explicitly named"
-    },
-    {
-      "label": "FINN.no (NO) marketplace listing, #1052 Roxy, price not shown",
-      "url": "https://www.finn.no/recommerce/forsale/item/453558921",
-      "reason": "only #1052 shown, no suffix; no price readable"
-    },
-    {
-      "label": "eBay.de, MINI GT ROXY Porsche 911 GT3 R #77 Road America, US$34.99, sold 21 Aug (109 sold)",
-      "url": "https://www.ebay.de/itm/406708676672",
-      "reason": "no MPN / catalogue suffix shown"
-    },
-    {
-      "label": "eBay.fr, NEW AO Racing IMSA Roxy PINK Mini GT Porsche 911 GT3 R #77, US$34.56, sold 25 Aug",
-      "url": "https://www.ebay.fr/itm/406965333370",
-      "reason": "no MPN / catalogue suffix shown"
-    },
-    {
-      "label": "Pacifiko (GT), Q895.00, in stock, new",
-      "url": "https://pacifiko.com/compras-en-linea/mini-gt-911-gt3-r-77-ao-racing-2024-im-sa-road-america-limited-edition-1-64-diecast-model-car-mgt01052&pid=YThjZjBiND",
-      "reason": "catalogue number shown only as MGT01052, no -L suffix"
-    },
-    {
-      "label": "MGT01052-BL at Hanz Driven (second listing), $33.00 (currency not named), sold out",
-      "url": "https://www.hanzdriven.com/en-us/collections/1-64-scale-models/products/pre-order-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-americamini-gt-1-64-scale",
-      "reason": "MiJo blister version"
-    },
-    {
-      "label": "eBay.de (UK seller), sealed, title shows MGT01052-L, EUR 49.20 + EUR 26.49 shipping",
-      "url": "https://www.ebay.de/shop/mini-gt-roxy",
-      "reason": "seen only on an eBay.de search page; item page could not be opened, so not counted (owner to confirm)"
+      "hkd": 425.11,
+      "price": "A$79.99",
+      "shop": "Redline Diecast (AU)",
+      "status": "Sold out (pre-order listing)",
+      "url": "https://redlinediecast.com.au/products/pre-order-mini-gt-porsche-911-gt3-r-77-ao-racing-2024-imsa-road-america-mgt01052-l"
     }
   ],
-  "fx": "1 AUD = 5.3827 HKD, 1 GBP = 10.4706 HKD, 1 EUR = 8.7373 HKD (XE mid-market, 8 Nov 2026)",
-  "notes": "Base model on the official Mini GT site: https://minigt.tsm-models.com/index.php?action=product-detail&id=1845. Re-checked 8 Nov: all 3 retail pages re-opened, prices unchanged, all sold out. Added Grand Prix Models (UK), £19.95, available to order."
+  "retailClose": [],
+  "retailRange": {
+    "high": 425.11,
+    "label": "6 shops, none confirmed in stock",
+    "low": 164.7
+  }
 }
