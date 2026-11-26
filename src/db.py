@@ -8,6 +8,9 @@ CLI (needs DATABASE_URL):
         upsert every <data dir>/cars/*.json; with --photos, a car whose <CODE>.jpg is missing
         there is stored without a photo; --prune deletes cars that are not in <data dir>
   python src/db.py export <data dir>                      write the database back out as JSON
+  python src/db.py contacts [N]                           print the N latest contact-form messages (default 20)
+
+The contact_requests table holds the messages sent with the site's contact form (api/contact.py).
 """
 import glob, json, os, sys
 from decimal import Decimal
@@ -51,6 +54,21 @@ CREATE TABLE IF NOT EXISTS excluded_listings (
   reason    text,
   UNIQUE (car_code, position)
 );
+CREATE TABLE IF NOT EXISTS contact_requests (
+  id           bigserial PRIMARY KEY,
+  created_at   timestamptz NOT NULL DEFAULT now(),
+  kind         text NOT NULL,
+  car_code     text,
+  email        text NOT NULL,
+  message      text,
+  page         text,
+  ip_hash      text,
+  user_agent   text,
+  alert_sent   boolean NOT NULL DEFAULT false,
+  alert_error  text
+);
+CREATE INDEX IF NOT EXISTS contact_requests_created ON contact_requests (created_at DESC);
+CREATE INDEX IF NOT EXISTS contact_requests_ip ON contact_requests (ip_hash, created_at);
 """
 
 KINDS = {"retail": "retail", "retailClose": "retail_close", "resale": "resale"}
@@ -170,7 +188,7 @@ def read_json_dir(src):
 
 
 def main(argv):
-    if not argv or argv[0] not in ("init", "import", "export"):
+    if not argv or argv[0] not in ("init", "import", "export", "contacts"):
         print(__doc__); return 2
     cmd = argv[0]
     with connect() as conn:
@@ -203,6 +221,17 @@ def main(argv):
                 with open(os.path.join(out, c["code"] + ".json"), "w", encoding="utf-8") as fh:
                     json.dump(c, fh, ensure_ascii=False, indent=2); fh.write("\n")
             print("exported", len(cars), "cars ->", out)
+        elif cmd == "contacts":
+            n = int(argv[1]) if len(argv) > 1 else 20
+            rows = conn.execute(
+                "SELECT created_at, kind, car_code, email, message, alert_sent, alert_error"
+                " FROM contact_requests ORDER BY created_at DESC LIMIT %s", [n]).fetchall()
+            for at, kind, code, email, msg, sent, err in rows:
+                alert = "alert sent" if sent else f"alert NOT sent ({err})"
+                print(f"{at:%Y-%m-%d %H:%M} UTC  {kind:<7} {code or '-':<14} {email}  [{alert}]")
+                if msg:
+                    print("    " + msg.replace("\n", "\n    "))
+            print(len(rows), "message(s)")
     return 0
 
 

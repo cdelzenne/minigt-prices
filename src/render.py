@@ -54,8 +54,15 @@ def retail_html(ri):
     if not ri["all_sold"] and ri["sold"]: lbl += f" · {ri['sold']} sold out"
     return f'{fmt(ri["avg"])}<small>{tags}{e(lbl)}</small>'
 
-def resale_html(r):
-    if not r: return '<button type="button" class="contact" data-u="minigt.prices" data-d="gmail.com" aria-label="Contact us about this model">Contact us</button>'
+def contact_button(code=None, label="Contact us"):
+    """Opens the contact form (see CONTACT_FORM); code pre-fills the model number."""
+    if code:
+        return (f'<button type="button" class="contact" data-kind="model" data-code="{e(code)}" '
+                f'aria-label="Contact us about {e(code)}">{e(label)}</button>')
+    return f'<button type="button" class="contact" data-kind="submit" aria-label="Submit a model number">{e(label)}</button>'
+
+def resale_html(r, code=None):
+    if not r: return contact_button(code)
     a, b = r["low"], r["high"]
     txt = fmt(a) if a == b else f"{fmt(a)}–{fmt(b)[3:]}"
     return f'{txt}<small>{e(r.get("label",""))}</small>'
@@ -108,6 +115,40 @@ def summary_sentence(c, ri, rr):
     return " ".join(parts)
 
 
+# Contact form: one dialog per page, opened by any button.contact; posts JSON to /api/contact.
+CONTACT_FORM = """<dialog id="contact-dlg" class="cf" aria-labelledby="cf-title">
+<button type="button" class="cf-close" aria-label="Close">&times;</button>
+<h2 id="cf-title" class="cf-title">Contact us</h2>
+<p class="cf-lead"></p>
+<form class="cf-form">
+<input type="hidden" name="kind" value="general">
+<label>Model number <input name="code" maxlength="40" autocomplete="off" spellcheck="false" placeholder="e.g. MGT00499-L"></label>
+<label>Your email <input name="email" type="email" required maxlength="254" autocomplete="email" inputmode="email"></label>
+<label><span>Message <span class="opt">(optional)</span></span><textarea name="message" rows="4" maxlength="2000"></textarea></label>
+<div class="cf-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+<button type="submit" class="cf-send">Send</button>
+</form>
+<p class="cf-status" role="status" aria-live="polite"></p>
+<p class="cf-privacy">Your email is only used to reply to you. It is never shown on this site.</p>
+</dialog>
+<script>
+(function(){var d=document.getElementById('contact-dlg');if(!d)return;var f=d.querySelector('form'),st=d.querySelector('.cf-status'),sb=f.querySelector('.cf-send'),
+t=d.querySelector('.cf-title'),ld=d.querySelector('.cf-lead'),last=null;
+function shut(){if(d.close)d.close();else d.removeAttribute('open');if(last)last.focus();}
+document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('button.contact');if(!b)return;ev.preventDefault();ev.stopPropagation();last=b;
+var k=b.getAttribute('data-kind')||'general',c=b.getAttribute('data-code')||'',sub=k==='submit';f.reset();f.kind.value=k;f.code.value=c;f.code.required=sub;
+f.hidden=false;sb.disabled=false;st.textContent='';st.className='cf-status';
+t.textContent=sub?'Submit a model':'Contact us';
+ld.textContent=sub?'Which Mini GT catalogue number would you like tracked? Leave your email and we will let you know.':'Have a price for this model, or want to buy or sell one? Leave your email and we will reply.';
+if(d.showModal)d.showModal();else d.setAttribute('open','');(sub?f.code:f.email).focus();});
+d.addEventListener('click',function(ev){if(ev.target===d||(ev.target.closest&&ev.target.closest('.cf-close')))shut();});
+f.addEventListener('submit',function(ev){ev.preventDefault();sb.disabled=true;st.className='cf-status';st.textContent='Sending…';
+fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:f.kind.value,code:f.code.value,email:f.email.value,message:f.message.value,website:f.website.value,page:location.pathname})})
+.then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||'Sorry, the message could not be sent. Please try again.');});})
+.then(function(){f.hidden=true;st.className='cf-status ok';st.textContent='Thanks! Your message was sent. We will reply by email.';})
+.catch(function(e){sb.disabled=false;st.className='cf-status err';st.textContent=e.message;});});})();
+</script>"""
+
 def page(title, desc, path, body, jsonld, last_checked, extra_head=""):
     url = BASE + path
     og_img = BASE + "/og.jpg"
@@ -146,11 +187,7 @@ def page(title, desc, path, body, jsonld, last_checked, extra_head=""):
 <p>Last updated {e(last_checked)}. <a href="/">All models</a> · <a href="/#method">How prices are collected</a></p>
 </footer>
 </div>
-<script>
-document.addEventListener('click',function(ev){{var b=ev.target.closest&&ev.target.closest('button.contact');if(!b)return;ev.preventDefault();ev.stopPropagation();
-var m=b.getAttribute('data-u')+'@'+b.getAttribute('data-d');var w=document.createElement('span');w.className='contact-shown';
-var a=document.createElement('a');a.href='mailto:'+m;a.textContent=m;w.appendChild(a);b.replaceWith(w);}});
-</script>
+{CONTACT_FORM}
 <script type="text/javascript" src="https://s.skimresources.com/js/310746X1799231.skimlinks.js"></script>
 </body>
 </html>
@@ -193,7 +230,7 @@ def car_page(c, last_checked):
                         'The average uses the same car under other catalogue codes:</p>' + src_table(c["retailClose"]))
     else:
         retail_block = '<p class="note">No verified retail listing found.</p>'
-    resale_block = src_table(c.get("resale")) if c.get("resale") else '<p class="note">No verified resale price yet. Have one, or want to buy or sell this model?</p><p><button type="button" class="contact" data-u="minigt.prices" data-d="gmail.com" aria-label="Contact us about this model">Contact us</button></p>'
+    resale_block = src_table(c.get("resale")) if c.get("resale") else '<p class="note">No verified resale price yet. Have one, or want to buy or sell this model?</p><p>' + contact_button(c["code"]) + '</p>'
     if c.get("resaleNote"): resale_block += f'<p class="note">{e(c["resaleNote"])}</p>'
     excl = ""
     if c.get("excluded"):
@@ -216,7 +253,7 @@ def car_page(c, last_checked):
 </header>
 <div class="facts">
   <div><span class="k">Retail (new, HKD)</span><span class="v">{retail_html(ri)}</span></div>
-  <div><span class="k">Resale (HKD)</span><span class="v">{resale_html(rr)}</span></div>
+  <div><span class="k">Resale (HKD)</span><span class="v">{resale_html(rr, c["code"])}</span></div>
   <div><span class="k">Catalogue number</span><span class="v mono">{e(c["code"])}</span></div>
   <div><span class="k">Checked</span><span class="v mono">{e(c.get("checkedAt",""))}</span></div>
 </div>
@@ -252,7 +289,7 @@ def index_page(cars, last_checked):
   {photo_tag(c,"thumb",96,72)}
   <span class="car"><a class="rowlink" href="/cars/{slug(c["code"])}"><span class="code">{e(c["code"])}</span><span class="name">{e(c["name"])}</span></a></span>
   <span class="price rp"><span class="plabel">Retail</span>{retail_html(ri)}</span>
-  <span class="price sp"><span class="plabel">Resale</span>{resale_html(rr)}</span>
+  <span class="price sp"><span class="plabel">Resale</span>{resale_html(rr, c["code"])}</span>
   <span class="chev" aria-hidden="true">›</span>
 </div>''')
 
@@ -269,7 +306,7 @@ def index_page(cars, last_checked):
   <label for="q">Search models</label>
   <input id="q" type="search" placeholder="Code, make or race (e.g. 1052, Porsche)" autocomplete="off">
   <span id="hits" class="hits" aria-live="polite"></span>
-  <span class="submit-model">Model not listed? Submit your model number <button type="button" class="contact" data-u="minigt.prices" data-d="gmail.com" aria-label="Submit a model number by email">Submit</button></span>
+  <span class="submit-model">Model not listed? Submit your model number {contact_button(label="Submit")}</span>
 </div>
 <section class="ledger" aria-label="Mini GT models and prices">
   <div class="row head" aria-hidden="true"><span></span><span>Model</span><span>Retail (HKD)</span><span>Resale (HKD)</span><span></span></div>

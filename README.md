@@ -15,9 +15,18 @@ Live site: https://minigt-prices.vercel.app
 - Prices are refreshed weekly by an automated job, which commits the new `data/cars/*.json` to `main`.
 - Every push that changes `data/cars/`, `photos/` or `src/db.py` runs the GitHub Action `.github/workflows/import-db.yml`, which loads `data/` into the database with `src/db.py import`. It needs the repository secret `DATABASE_URL`; it can also be run by hand from the Actions tab.
 - Photos, the stylesheet and the other static files are served from this repo as before.
+- **Contact form:** the "Contact us" and "Submit" buttons open a form that posts to `/api/contact` (`api/contact.py`). Each message is saved in the `contact_requests` table and an alert is emailed to the owner, with the visitor's address as Reply-To. Spam protection: a hidden honeypot field and at most 5 messages per visitor per hour (IP stored only as a hash). List messages with `python3 src/db.py contacts [N]`.
+
+## Contact form settings (Vercel environment variables)
+- `ALERT_EMAIL_TO`: where alerts go (required for alerts).
+- Mail provider, either:
+  - `SMTP_USER` and `SMTP_PASSWORD` (e.g. a Gmail address and a Google app password; `SMTP_HOST`/`SMTP_PORT` default to smtp.gmail.com:465), or
+  - `RESEND_API_KEY` (Resend; without a verified domain it can only send to the Resend account's own address).
+- `ALERT_EMAIL_FROM` (optional): sender name and address.
+- Without a mail provider, messages are still saved and the missing alert is recorded in `alert_error`.
 
 ## Database
-Three tables: `cars` (one row per model: name, check date, resale range, notes, exchange rates, photo credit), `listings` (retail, close-match and resale rows, in display order) and `excluded_listings` (listings checked but not counted).
+Four tables: `cars` (one row per model: name, check date, resale range, notes, exchange rates, photo credit), `listings` (retail, close-match and resale rows, in display order), `excluded_listings` (listings checked but not counted) and `contact_requests` (contact-form messages).
 
 ```
 export DATABASE_URL=postgres://...
@@ -33,7 +42,8 @@ python3 src/db.py export <data dir>            # dump the database back to JSON
 ## Layout
 - `api/site.py`: serves the pages from the database.
 - `src/render.py`: the page templates, shared by the server and the static export.
-- `src/db.py`: schema, import and export.
+- `api/contact.py`: the contact-form endpoint.
+- `src/db.py`: schema, import, export and the `contacts` listing.
 - `src/build_site.py`: static export of the whole site, from JSON or `--db`, for previews and diffs.
 - `src/site.css`: the stylesheet source; keep `site.css` at the root identical to it.
 - `photos/`, `site.css`, `robots.txt`, `og.jpg`, `favicon.svg`, `vercel.json`: static files.

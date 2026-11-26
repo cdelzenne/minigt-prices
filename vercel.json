@@ -4,6 +4,9 @@
   "functions": {
     "api/site.py": {
       "includeFiles": "src/**"
+    },
+    "api/contact.py": {
+      "includeFiles": "src/**"
     }
   },
   "rewrites": [
