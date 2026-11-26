@@ -12,7 +12,8 @@ Live site: https://minigt-prices.vercel.app
 ## How it works
 - The listed cars live in a Postgres database (Neon, connected to the Vercel project as `DATABASE_URL`).
 - `/`, `/cars/<code>`, `/sitemap.xml` and `/llms.txt` are rendered from the database by `api/site.py` and cached at Vercel's edge for an hour, so a database update shows on the site within the hour without a commit.
-- Prices are refreshed weekly by an automated job, which writes each car to the database with `src/db.py import`.
+- Prices are refreshed weekly by an automated job, which commits the new `data/cars/*.json` to `main`.
+- Every push that changes `data/cars/`, `photos/` or `src/db.py` runs the GitHub Action `.github/workflows/import-db.yml`, which loads `data/` into the database with `src/db.py import`. It needs the repository secret `DATABASE_URL`; it can also be run by hand from the Actions tab.
 - Photos, the stylesheet and the other static files are served from this repo as before.
 
 ## Database
@@ -27,7 +28,7 @@ python3 src/db.py export <data dir>            # dump the database back to JSON
 - One JSON file per model, in the format of `data/cars/*.json`. Importing a car replaces all of its listings.
 - `--prune` also deletes cars that are not in `<data dir>`.
 - A new model also needs its photo committed to `photos/<code>.jpg`; a car whose photo is missing is stored without one.
-- `data/` is the snapshot the database was seeded from (8 Nov 2026). The database, not `data/`, is what the site shows.
+- `data/` is the latest weekly snapshot, and the Action imports it on every push. The database, not `data/`, is what the site shows.
 
 ## Layout
 - `api/site.py`: serves the pages from the database.

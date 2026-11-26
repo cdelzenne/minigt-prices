@@ -1,0 +1,48 @@
+# Loads data/cars/*.json into the site's Postgres database whenever the data is pushed to main,
+# so the live site (rendered from the database, cached up to an hour) picks up the new prices.
+# Needs the repository secret DATABASE_URL (Settings → Secrets and variables → Actions).
+name: Import data to database
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/cars/**"
+      - "photos/**"
+      - "src/db.py"
+  workflow_dispatch:
+
+concurrency:
+  group: import-db
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - name: Check the database secret
+        run: |
+          if [ -z "$DATABASE_URL" ]; then
+            echo "::error::The DATABASE_URL repository secret is not set, so the database was not updated."
+            exit 1
+          fi
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Import cars
+        run: |
+          python3 src/db.py init
+          python3 src/db.py import data --photos photos
