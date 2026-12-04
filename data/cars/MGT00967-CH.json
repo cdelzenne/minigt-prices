@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-16",
+  "checkedAt": "2026-11-30",
   "code": "MGT00967-CH",
   "excluded": [
     {
@@ -43,9 +43,9 @@
       "url": "https://www.carouselstore.co.uk/products/1-64-diecast-lamborghini-huracan-lb-works-ver-2-mad-mike-nimbul-mgt00967-limited-edition-generic"
     }
   ],
-  "fx": "1 CAD = 5.4946 HKD, 1 EUR = 8.6449 HKD, 1 USD = 7.8456 HKD, 1 HKD = 1 HKD (XE mid-market, 16 Nov 2026)",
+  "fx": "1 CAD = 5.4984 HKD, 1 EUR = 8.5634 HKD, 1 USD = 7.8287 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
   "name": "Lamborghini Huracán LB★WORKS ver. 2 Mad Mike NIMBUL (-CH version)",
-  "notes": "Re-checked 16 Nov: all five close-match shop rows re-opened, prices and stock unchanged (HKD re-converted at 16 Nov rates). No retail listing for MGT00967-CH found.",
+  "notes": "Re-checked 30 Nov: Horizon Diecast box (MGT00967, C$14.99 sale, was C$18.99) and blister (MGT00967-BL, price not shown, C$16.99 kept) both sold out; Model Cars Houston (MGT00967-BL, US$17.99) still sold out. Selection RS and Treasured Models were not re-opened. No retail listing for MGT00967-CH found. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
   "photo": {
     "caption": "Mini GT prototype photo, RHD shown (no -CH or box photo found)",
     "id": "4d708500eaa70dbc301797b1ce127431",
@@ -55,40 +55,40 @@
     "url": "/_blob/4d708500eaa70dbc301797b1ce127431"
   },
   "resale": [],
-  "resaleNote": "Re-checked 16 Nov treating -CH as a regular catalogue suffix (not chase). No shop or resale listing showing MGT00967-CH could be found or opened. The listings found carry MGT00967 (box), -BL (blister) or -R (RHD). eBay pages could not be opened this run.",
+  "resaleNote": "Re-checked 30 Nov treating -CH as a regular catalogue suffix (not chase). No shop or resale listing showing MGT00967-CH could be found or opened. The listings found carry MGT00967 (box), -BL (blister) or -R (RHD). eBay.de item pages and Carousell HK search could not be opened this run.",
   "resaleRange": null,
   "retail": [],
   "retailClose": [
     {
-      "hkd": 82.36,
+      "hkd": 82.42,
       "price": "C$14.99 (sale, was C$18.99)",
       "shop": "Horizon Diecast (CA) — MGT00967, box",
       "status": "Sold out",
       "url": "https://horizondiecast.com/products/preorder-minigt-1-64-lamborghini-huracan-lb-works-ver-2-mad-mike-nimbul-mgt00967"
     },
     {
-      "hkd": 93.35,
+      "hkd": 93.42,
       "price": "C$16.99 (sale, was C$21.99)",
       "shop": "Horizon Diecast (CA) — MGT00967-BL, blister",
-      "status": "Sold out",
+      "status": "Sold out (variant price not shown 30 Nov; price from 23 Nov)",
       "url": "https://horizondiecast.com/products/preorder-minigt-1-64-lamborghini-huracan-lb-works-ver-2-mad-mike-nimbul-mgt00967"
     },
     {
-      "hkd": 129.24,
+      "hkd": 128.02,
       "price": "€14.95",
       "shop": "Selection RS (FR) — MGT00967-R",
-      "status": "Out of stock",
+      "status": "Out of stock — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://selectionrs.com/en/lamborghini-model-cars/27730-lamborghini-huracan-lb-works-v-2-mad-mike-nimbul-2024-1-64-mini-gt-mgt00967-r.html"
     },
     {
       "hkd": 390.0,
       "price": "HK$390.00",
       "shop": "Treasured Models (HK) — MGT00967, LBWK card blister",
-      "status": "Sold out",
+      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://treasuredmodels.com/products/mini-gt-lamborghini-huracan-lb-works-ver-2-mad-mike-nimbul-lbwk-card-blister-packaging-mgt00967-1-64-diecast"
     },
     {
-      "hkd": 141.14,
+      "hkd": 140.84,
       "price": "US$17.99",
       "shop": "Model Cars Houston (US) — MGT00967-BL, blister",
       "status": "Sold out",

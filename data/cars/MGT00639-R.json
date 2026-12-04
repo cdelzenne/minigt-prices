@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-16",
+  "checkedAt": "2026-11-30",
   "code": "MGT00639-R",
   "excluded": [
     {
@@ -74,17 +74,17 @@
     },
     {
       "label": "eBay US item 225976560357, 'MINI GT 639 ... Yellow New RHD' (search result)",
-      "reason": "page could not be opened on 8 Nov or 16 Nov; code and price unverified",
+      "reason": "page could not be opened on 8 Nov, 16 Nov or 23 Nov; code and price unverified",
       "url": "https://www.ebay.com/itm/225976560357"
     },
     {
       "label": "Carousell SG, 'Aventador GT Evo Yellow Mini GT 639' (search result)",
-      "reason": "page could not be opened on 8 Nov or 16 Nov; drive side and price unverified",
+      "reason": "page could not be opened on 8 Nov, 16 Nov or 23 Nov; drive side and price unverified",
       "url": "https://www.carousell.sg/p/lb-silhouette-works-lamborghini-aventador-gt-evo-yellow-mini-gt-639-1317033391/"
     },
     {
       "label": "Carousell PH, 'Aventador GT EVO Yellow (CHASE)' (search result)",
-      "reason": "page could not be opened on 8 Nov or 16 Nov; titled as a chase, code and drive side unverified",
+      "reason": "page could not be opened on 8 Nov, 16 Nov or 23 Nov; titled as a chase, code and drive side unverified",
       "url": "https://www.carousell.ph/p/mini-gt-1-64-scale-lamborghini-lb-silhouette-works-lbwk-aventador-gt-evo-yellow-chase-die-cast-car-1310714215/"
     },
     {
@@ -96,11 +96,21 @@
       "label": "Desertcart Cyprus (Amazon reseller), MGT00639",
       "reason": "code MGT00639 with no suffix, no drive side, no price shown",
       "url": "https://www.desertcart.com.cy/products/729103765"
+    },
+    {
+      "label": "Amazon US, True Scale Miniatures LB-Silhouette Works Aventador GT EVO Yellow, MGT00639 (search result, 23 Nov)",
+      "reason": "title shows MGT00639 with no suffix, and Amazon blocks automated reading",
+      "url": "https://www.amazon.com/clp/B0CVV8LYVN"
+    },
+    {
+      "label": "eBay US (seller in California), Murcielago GT EVO LB-Silhouette Works Yellow MGT01135, US$14.99, out of stock",
+      "reason": "different car (Murciélago, MGT01135)",
+      "url": "https://www.ebay.com/itm/198224316565"
     }
   ],
-  "fx": "1 GBP = 10.3690 HKD, 1 SGD = 6.0913 HKD (XE mid-market, 16 Nov 2026)",
+  "fx": "1 GBP = 10.2577 HKD, 1 SGD = 6.0680 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
   "name": "Lamborghini LB-Silhouette WORKS Aventador GT EVO Yellow — Mini GT #639 (RHD)",
-  "notes": "Released as MGT00639-R (RHD), MGT00639-L (LHD) and MGT00639-MJ (Mijo Exclusives). Re-checked 16 Nov: 2 retail listings for the RHD version (Rainbow Railways £11.50, stock not shown; Sipokaz Mart S$38.90, SKU MGT00639-R, out of stock), unchanged. Modelmatic (SKU MGT00639, RHD) and Mini Toy Sensei (No.639, RHD) are excluded because no -R code is shown. The Sipokaz Mart (SG) price is well above the UK shop. The official minigt.tsm-models.com page blocks automated reading, so the identification rests on shop pages.",
+  "notes": "Released as MGT00639-R (RHD), MGT00639-L (LHD) and MGT00639-MJ (Mijo Exclusives). Re-checked 30 Nov: Rainbow Railways still £11.50 and now shows Out of Stock (stock was not shown before). Sipokaz Mart (SG, S$38.90, SKU MGT00639-R) failed to open for the second week; row kept from 16 Nov. Modelmatic (SKU MGT00639, RHD) and Mini Toy Sensei (No.639, RHD) are excluded because no -R code is shown. The official minigt.tsm-models.com page blocks automated reading, so the identification rests on shop pages. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
   "photo": {
     "caption": "Model (prototype sample, LHD version shown)",
     "id": "20a4132ffe7664803de0f08172fb5a4b",
@@ -110,28 +120,28 @@
     "url": "/_blob/20a4132ffe7664803de0f08172fb5a4b"
   },
   "resale": [],
-  "resaleNote": "No resale listing could be verified on 16 Nov. An eBay US #639 Yellow listing (US$40 + US$6, last one) shows no code suffix or drive side. An eBay US listing titled RHD, Carousell SG/PH listings (one titled chase) and several eBay DE search results could not be opened.",
+  "resaleNote": "No resale listing could be verified on 30 Nov. An eBay US #639 Yellow listing (US$40 + US$6, last one, still shown 23 Nov) shows no code suffix or drive side. An eBay US listing titled RHD, Carousell SG/PH listings (one titled chase) and several eBay DE results could not be opened.",
   "resaleRange": null,
   "retail": [
     {
-      "hkd": 119.24,
+      "hkd": 117.96,
       "price": "£11.50",
       "shop": "Rainbow Railways (UK)",
-      "status": "Stock not shown",
+      "status": "Out of stock",
       "url": "https://rainbowrailways.co.uk/product/minigt-mgt00639-r-lambourghini-lb-silhouette-aventador-gt-evo-yellow-rhd-164-scale/"
     },
     {
-      "hkd": 236.95,
+      "hkd": 236.05,
       "price": "S$38.90",
       "shop": "Sipokaz Mart (SG)",
-      "status": "Out of stock",
+      "status": "Out of stock (as of 16 Nov) — could not be re-opened 23 Nov or 30 Nov",
       "url": "https://www.sipokazmart.com/product-page/lamborghini-lb-silhouette-works-aventador-gt-evo-yellow"
     }
   ],
   "retailClose": [],
   "retailRange": {
-    "high": 236.95,
+    "high": 236.05,
     "label": "2 shops, none confirmed in stock",
-    "low": 119.24
+    "low": 117.96
   }
 }

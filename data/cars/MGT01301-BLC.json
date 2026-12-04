@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-16",
+  "checkedAt": "2026-11-30",
   "code": "MGT01301-BLC",
   "excluded": [
     {
@@ -38,9 +38,9 @@
       "url": "https://jrcollectibles.eu/products/pre-order-mini-gt-ford-mustang-gtd-spirit-of-america-2025"
     }
   ],
-  "fx": "1 USD = 7.8456 HKD, 1 MYR = 1.9202 HKD, 1 AUD = 5.3146 HKD, 1 GBP = 10.3690 HKD, 1 EUR = 8.6449 HKD (XE mid-market, 16 Nov 2026)",
+  "fx": "1 USD = 7.8287 HKD, 1 MYR = 1.9000 HKD, 1 EUR = 8.5634 HKD, 1 AUD = 5.2025 HKD, 1 GBP = 10.2577 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
   "name": "Ford Mustang GTD America 250, USA Exclusive (MiJo blister) — Chase",
-  "notes": "Chase confirmed by the owner. Chase cars aren't sold on their own at retail, so the retail figure is a close match from the regular blister versions of the same car. Re-checked 16 Nov: 6 of 7 close-match pages re-opened, prices unchanged (Downskale now sold out); Big Boy Studio UK page still could not be opened (25 Oct price carried). Added Model Car World (DE), MGT01301-BL, €24.95, no longer available.",
+  "notes": "Chase confirmed by the owner. Chase cars aren't sold on their own at retail, so the retail figure is a close match from the regular blister versions of the same car. Re-checked 30 Nov: JL Hobby (MYR 80, in stock), Little Bolide (€20.76 special offer, in stock) and Model Car World (€24.95, add to cart, 3-5 workdays) re-opened and unchanged. The other US, AU and UK close-match pages were not re-opened; Big Boy Studio UK still carries its 25 Oct price. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
   "photo": {
     "caption": "Blister pack, from the chase listing",
     "id": "1b1dbf2f1971f20d24001011db589536",
@@ -51,83 +51,83 @@
   },
   "resale": [
     {
-      "hkd": 392.28,
+      "hkd": 391.44,
       "price": "US$50.00",
       "shop": "More Than Diecast (US), titled CHASE, SKU MGT01301",
-      "status": "Sold out",
+      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://morethandiecast.com/products/mini-gt-ford-mustang-gtd-america-250"
     },
     {
-      "hkd": 549.11,
+      "hkd": 547.93,
       "price": "US$69.99 (free shipping)",
       "shop": "eBay US, titled Chase!, MPN MGT01301, new",
-      "status": "Active, 4 available (11 sold)",
+      "status": "Active, 4 available (11 sold) — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://www.ebay.com/itm/278267813011"
     }
   ],
-  "resaleNote": "At the owner's request, listings titled as the chase of MGT01301 are counted even though they show only MGT01301, not the -BLC suffix. eBay figure is an asking price. Re-checked 16 Nov: both listings unchanged; no new chase-titled listing found.",
+  "resaleNote": "At the owner's request, listings titled as the chase of MGT01301 are counted even though they show only MGT01301, not the -BLC suffix. eBay figure is an asking price. Neither listing could be re-opened on 30 Nov (More Than Diecast sold out at US$50.00 and eBay US US$69.99, 4 available, 11 sold, as of 23 Nov); no new chase-titled listing found.",
   "resaleRange": {
-    "high": 549.11,
+    "high": 547.93,
     "label": "2 chase-titled listings (More Than Diecast sold-out price, eBay US asking price)",
-    "low": 392.28
+    "low": 391.44
   },
   "retail": [],
   "retailClose": [
     {
-      "hkd": 141.14,
+      "hkd": 140.84,
       "price": "US$17.99",
       "shop": "Diecast Talk (US) — MGT01301-BL, regular blister",
-      "status": "Sold out",
+      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://shopdiecasttalk.com/products/mini-gt-1-64-ford-mustang-gtd-america-250-usa-exclusive-lhd-limited-edition-mijo-exclusives"
     },
     {
-      "hkd": 141.14,
+      "hkd": 140.84,
       "price": "US$17.99",
       "shop": "Downskale (US) — MGT01301-BL, regular blister",
-      "status": "Sold out",
+      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://downskale.com/products/mini-gt-ford-mustang-gtd-america-250-usa-exclusive-lhd-limited-edition-mijo-exclusives-blue-red-white"
     },
     {
-      "hkd": 141.14,
+      "hkd": 140.84,
       "price": "US$17.99",
       "shop": "GT Hobby Store (US) — MGT01301-BL, regular blister",
-      "status": "Pre-order, add to cart (expected July 2026)",
+      "status": "Pre-order, add to cart (expected July 2026) — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://gthobbystore.us/products/mini-gt-1-64-ford-mustang-gtd-america-250-usa-exclusive-lhd-limited-edition"
     },
     {
-      "hkd": 153.62,
+      "hkd": 152.0,
       "price": "MYR 80.00",
       "shop": "JL Hobby (MY) — MGT01301-BL, regular blister",
       "status": "In stock",
       "url": "https://jlhobbymy.com/item/Mini-GT-164-Ford-Mustang-GTD-America-250/6271145266249728"
     },
     {
-      "hkd": 201.95,
-      "price": "A$38.00",
-      "shop": "Relove Oxley (AU) — MGT01301-BL, regular blister, factory sealed",
-      "status": "Stock unclear (Sold out label, but page says 7 in stock; reduced to clear)",
-      "url": "https://shop.reloveoxley.com/products/minigt-ford-mustang-gtd-america-250-164-scale"
-    },
-    {
-      "hkd": 207.28,
-      "price": "£19.99",
-      "shop": "Big Boy Studio UK — MGT01301-BLCH",
-      "status": "Sold out — could not be re-opened 1 Nov, 8 Nov, 16 Nov; price from 25 Oct",
-      "url": "https://www.bigboystudiouk.co.uk/products/mini-gt-1-64-ford-mustang-gtd-america-250-usa-exclusive-mgt01301-blch"
-    },
-    {
-      "shop": "Model Car World (DE) — MGT01301-BL, regular blister",
-      "price": "€24.95",
-      "hkd": 215.69,
-      "status": "No longer available",
-      "url": "https://www.modelcarworld.com/en/prod/1014012/ford-mustang-gtd-2026-america-250-1-64-mini-gt"
-    },
-    {
-      "hkd": 224.33,
-      "price": "€25.95",
+      "hkd": 177.78,
+      "price": "€20.76 (special offer, was €25.95)",
       "shop": "Little Bolide (FR) — MGT01301-BL, regular blister",
       "status": "In stock",
       "url": "https://en.littlebolide.com/mgt01301-bl/mini-gt-1-64-ford-mustang-gtd-america-250-2026/"
+    },
+    {
+      "hkd": 197.69,
+      "price": "A$38.00",
+      "shop": "Relove Oxley (AU) — MGT01301-BL, regular blister, factory sealed",
+      "status": "Stock unclear (Sold out label, but page says 7 in stock; reduced to clear) — not re-opened 30 Nov (last checked 23 Nov)",
+      "url": "https://shop.reloveoxley.com/products/minigt-ford-mustang-gtd-america-250-164-scale"
+    },
+    {
+      "hkd": 205.05,
+      "price": "£19.99",
+      "shop": "Big Boy Studio UK — MGT01301-BLCH",
+      "status": "Sold out — could not be re-opened 1 Nov, 8 Nov, 16 Nov, 23 Nov, 30 Nov; price from 25 Oct",
+      "url": "https://www.bigboystudiouk.co.uk/products/mini-gt-1-64-ford-mustang-gtd-america-250-usa-exclusive-mgt01301-blch"
+    },
+    {
+      "hkd": 213.66,
+      "price": "€24.95",
+      "shop": "Model Car World (DE) — MGT01301-BL, regular blister",
+      "status": "Add to cart available, delivery 3-5 workdays",
+      "url": "https://www.modelcarworld.com/en/prod/1014012/ford-mustang-gtd-2026-america-250-1-64-mini-gt"
     }
   ],
   "retailRange": null

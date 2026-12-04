@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-16",
+  "checkedAt": "2026-11-30",
   "code": "MGT00057-R",
   "excluded": [
     {
@@ -24,12 +24,12 @@
     },
     {
       "label": "eBay SG/DE 'MINI GT 57 LBWK Aventador Light Blue RHD Asia version' (item 235614990923)",
-      "reason": "page could not be opened on 1 Nov, 8 Nov or 16 Nov (ebay.com.sg and ebay.de); price and condition unverified",
+      "reason": "page could not be opened on 1 Nov, 8 Nov, 16 Nov or 23 Nov (ebay.com.sg and ebay.de); price and condition unverified",
       "url": "https://www.ebay.com.sg/itm/235614990923"
     },
     {
       "label": "Carousell SG, 'Mini GT LB Works Lamborghini Aventador Light Blue (RHD)' and a second Light Blue listing",
-      "reason": "pages could not be opened on 1 Nov, 8 Nov or 16 Nov",
+      "reason": "pages could not be opened on 1 Nov, 8 Nov, 16 Nov or 23 Nov",
       "url": "https://www.carousell.sg/p/mini-gt-lb-works-lamborghini-aventador-light-blue-rhd-280574341/"
     },
     {
@@ -48,9 +48,9 @@
       "url": "https://modelmatic.uk/products/lb-works-lamborghini-aventador-light-blue"
     }
   ],
-  "fx": "1 USD = 7.8456 HKD (XE mid-market, 16 Nov 2026); HLJ row recomputed at this rate from its 8 Nov USD price",
+  "fx": "1 USD = 7.8287 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
   "name": "LB★WORKS Lamborghini Aventador Light Blue — Mini GT #57 (RHD, 2019)",
-  "notes": "Released 2019 as MGT00057-R (RHD) and MGT00057-L (LHD). Re-checked 16 Nov: the only retail listing (HLJ, discontinued on 8 Nov) could not be re-opened, so its price is from 8 Nov. Modelmatic shows SKU MGT00057 without suffix (states RHD, £12.99, sold out), so it is not counted. The official minigt.tsm-models.com page blocks automated reading, so the identification rests on shop pages (HLJ).",
+  "notes": "Released 2019 as MGT00057-R (RHD) and MGT00057-L (LHD). Re-checked 30 Nov: the only retail listing (HLJ, discontinued on 8 Nov) could not be re-opened for the third week running, so its price is from 8 Nov. Modelmatic shows SKU MGT00057 without suffix (states RHD, £12.99, sold out), so it is not counted. The official minigt.tsm-models.com page blocks automated reading, so the identification rests on shop pages (HLJ). HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
   "photo": {
     "caption": "Model car",
     "id": "d4d46966cf1c8b7573a9660322c2787d",
@@ -60,21 +60,21 @@
     "url": "/_blob/d4d46966cf1c8b7573a9660322c2787d"
   },
   "resale": [],
-  "resaleNote": "No resale listing could be verified on 16 Nov. The one readable eBay listing (US, used, US$80) still shows no drive side; the RHD-titled eBay SG/DE and Carousell SG listings could not be opened.",
+  "resaleNote": "No resale listing could be verified on 30 Nov. The RHD-titled eBay DE listing (item 235614990923) and Carousell SG listings still could not be opened; a Tokopedia search showed no #57 Light Blue listing.",
   "resaleRange": null,
   "retail": [
     {
-      "hkd": 80.89,
+      "hkd": 80.71,
       "price": "US$10.31 (was US$12.13)",
       "shop": "HobbyLink Japan",
-      "status": "Discontinued — could not be re-opened 16 Nov; price from 8 Nov",
+      "status": "Discontinued — could not be re-opened 16 Nov, 23 Nov or 30 Nov; price from 8 Nov",
       "url": "https://www.hlj.com/1-64-scale-lb-works-lamborghini-aventador-light-blue-right-hand-drive-mngmgt00057-r"
     }
   ],
   "retailClose": [],
   "retailRange": {
-    "high": 80.89,
+    "high": 80.71,
     "label": "1 shop, none confirmed in stock",
-    "low": 80.89
+    "low": 80.71
   }
 }

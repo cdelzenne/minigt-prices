@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-16",
+  "checkedAt": "2026-11-30",
   "code": "MGT00841-CH",
   "excluded": [],
-  "fx": "1 USD = 7.8456 HKD, 1 CAD = 5.4946 HKD, 1 AUD = 5.3146 HKD (XE mid-market, 16 Nov 2026)",
+  "fx": "1 USD = 7.8287 HKD, 1 CAD = 5.4984 HKD, 1 AUD = 5.2025 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
   "name": "McLaren 720S LB★Works Purple (-CH version)",
-  "notes": "Re-checked 16 Nov: all seven close-match shop rows re-opened, prices and stock unchanged (Horizon Diecast box/blister prices confirmed from its product data: MGT00841 C$12.99, MGT00841-BL C$20.99, both sold out). HKD re-converted at 16 Nov rates. No retail listing for MGT00841-CH found.",
+  "notes": "Re-checked 30 Nov: Horizon Diecast box (MGT00841, C$12.99) and blister (MGT00841-BL) both sold out (blister price not shown, C$20.99 kept from 23 Nov); Hobbyco (A$24.99) and Model Cars Houston (US$15.99) still sold out. GP Mini Auto, Miskha Garage and Hotmatch were not re-opened. No retail listing for MGT00841-CH found. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
   "photo": {
     "caption": "Box and car, LHD box version (no -CH photo found)",
     "id": "474e7a81c73e4907bca46a5debd3b28f",
@@ -14,57 +14,57 @@
     "url": "/_blob/474e7a81c73e4907bca46a5debd3b28f"
   },
   "resale": [],
-  "resaleNote": "Re-checked 16 Nov treating -CH as a regular catalogue suffix (not chase). No shop or resale listing showing MGT00841-CH could be found or opened. Big Boy Studio UK once listed MGT00841-CH, but that page is gone. The listings found carry MGT00841, -BL, -R or -MJ. eBay pages could not be opened.",
+  "resaleNote": "Re-checked 30 Nov treating -CH as a regular catalogue suffix (not chase). No shop or resale listing showing MGT00841-CH could be found or opened. Search results showed only MGT00841 / -BL / -R / -MJ shop pages and unrelated eBay items (Hot Wheels, Matchbox, MGT00828). Several eBay.de/eBay.com item pages, Carousell and Shopee search pages could not be opened.",
   "resaleRange": null,
   "retail": [],
   "retailClose": [
     {
-      "hkd": 109.76,
+      "hkd": 109.52,
       "price": "US$13.99",
       "shop": "GP Mini Auto (US) — MGT00841-BL, blister",
-      "status": "Sold out",
+      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://gpminiauto.com/products/preorder-mini-gt-841-mclaren-720s-lb-works-purple-1-64"
     },
     {
-      "hkd": 125.53,
+      "hkd": 125.26,
       "price": "US$16.00",
       "shop": "Miskha Garage — MGT00841, box",
-      "status": "Out of stock",
+      "status": "Out of stock — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://www.miskhagarage.com/en/products/mini-gt-mclaren-720s-lb-works-purple-841"
     },
     {
-      "hkd": 71.37,
+      "hkd": 71.42,
       "price": "C$12.99",
       "shop": "Horizon Diecast (CA) — MGT00841, box",
       "status": "Sold out",
       "url": "https://horizondiecast.com/products/mini-gt-1-64-mclaren-720s-lb-works-purple-mgt00841"
     },
     {
-      "hkd": 115.33,
+      "hkd": 115.41,
       "price": "C$20.99",
       "shop": "Horizon Diecast (CA) — MGT00841-BL, blister",
-      "status": "Sold out",
+      "status": "Sold out (variant price not shown 30 Nov; price from 23 Nov)",
       "url": "https://horizondiecast.com/products/mini-gt-1-64-mclaren-720s-lb-works-purple-mgt00841"
     },
     {
-      "hkd": 125.45,
+      "hkd": 125.18,
       "price": "US$15.99",
       "shop": "Model Cars Houston (US) — MGT00841-MJ",
       "status": "Sold out",
       "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-mclaren-720s-lb-works-in-purple"
     },
     {
-      "hkd": 132.81,
+      "hkd": 130.01,
       "price": "A$24.99",
       "shop": "Hobbyco (AU) — MGT00841R",
       "status": "Sold out (notify me when available)",
       "url": "https://www.hobbyco.com.au/products/1-64-mclaren-720s-lb-works-purple"
     },
     {
-      "hkd": 100.92,
+      "hkd": 98.8,
       "price": "A$18.99 (sale, was A$19.99)",
       "shop": "Hotmatch Collectables (AUD pricing) — MGT00841",
-      "status": "Sold out",
+      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
       "url": "https://hotmatchcollectables.com/products/mini-gt-mclaren-720s-lb-works-purple"
     }
   ],
