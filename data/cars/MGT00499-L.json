@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "code": "MGT00499-L",
   "excluded": [
     {
@@ -88,9 +88,9 @@
       "url": "https://www.amazon.co.uk/MINI-GT-64-MGT00499-L-Lamborghini/dp/B0BNMCCJYL"
     }
   ],
-  "fx": "1 USD = 7.8287 HKD, 1 EUR = 8.5634 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
+  "fx": "1 USD = 7.8341 HKD, 1 EUR = 8.4830 HKD (XE mid-market, 5 Dec 2026 close — latest on 7 Dec 2026)",
   "name": "Lamborghini Huracán GT3 EVO #39 2022 IMSA Road America 2nd Place (LHD)",
-  "notes": "Re-checked 30 Nov: HobbyDigi page still could not be opened (price kept from 25 Oct); HobbyLink Japan (US$15.61, discontinued) and Cartima (€16.95, no longer available) were not re-opened this week. The Amazon UK listing titled MGT00499-L is still blocked, so it is not counted. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
+  "notes": "Re-checked 7 Dec: none of the three retail pages could be re-opened (HobbyDigi still failing since 1 Nov; HobbyLink Japan and Cartima not surfaced). The Amazon UK listing titled MGT00499-L is still blocked, so it is not counted. HKD re-converted at XE's 5 Dec close (latest available on 7 Dec). Pages can only be opened after they surface in a web search, and some fetches now return an old cached copy; cached copies were not counted, so rows marked 'not re-opened' keep their last verified price and status.",
   "photo": {
     "caption": "Car photo (no box photo found)",
     "id": "b611b3a131926c73643ddfa5685c4e53",
@@ -100,34 +100,34 @@
     "url": "/_blob/b611b3a131926c73643ddfa5685c4e53"
   },
   "resale": [],
-  "resaleNote": "No verified resale price (re-checked 30 Nov). The eBay UK catalogue page for MGT00499-L is still sold out with no price; related listings on it are titled MGT00499 LHD (£109.89 + £4.52) or show no code (£166.61), so they can't be matched. Carousell HK, HobbySearch and eBay AU results still could not be read on 23 Nov; Shopee TW needs JavaScript.",
+  "resaleNote": "No verified resale price (re-checked 7 Dec). The eBay UK catalogue page for MGT00499-L is still sold out with no price; related listings on it are titled MGT00499 LHD (£109.89 + £4.52) or show no code (£166.61), so they can't be matched. Carousell HK, HobbySearch and eBay AU results still could not be read on 23 Nov; Shopee TW needs JavaScript.",
   "resaleRange": null,
   "retail": [
     {
       "hkd": 59.9,
       "price": "HK$59.90",
       "shop": "HobbyDigi (HK)",
-      "status": "Stock not shown — could not be re-opened 1 Nov, 8 Nov, 16 Nov, 23 Nov, 30 Nov; price from 25 Oct",
+      "status": "Stock not shown — could not be re-opened 1 Nov, 8 Nov, 16 Nov, 23 Nov, 30 Nov, 7 Dec; price from 25 Oct",
       "url": "https://www.hobbydigi.com/en_us/tsm-1-64-mini-gt-diecast-model-car-lamborghini-huracan-gt3-evo-39-2022-imsa-road-america-2nd-place-lhd"
     },
     {
-      "hkd": 122.21,
+      "hkd": 122.29,
       "price": "US$15.61 (was US$17.35)",
       "shop": "HobbyLink Japan",
-      "status": "Discontinued, out of stock — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Discontinued, out of stock — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.hlj.com/1-64-scale-lamborghini-huracan-gt3-evo-imsa-road-america-2022-2nd-place-winner-39-left-handle-mngmgt00499-l"
     },
     {
-      "hkd": 145.15,
+      "hkd": 143.79,
       "price": "€16.95",
       "shop": "Cartima Modelcars (DE)",
-      "status": "No longer available — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "No longer available — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.cartima-modelcars.de/en/lamborghini-huracan-gt3-evo-imsa-road-america-2022-mini-gt-1-64-mgt00499-l/MGT00499-L"
     }
   ],
   "retailClose": [],
   "retailRange": {
-    "high": 145.15,
+    "high": 143.79,
     "label": "3 shops, none confirmed in stock",
     "low": 59.9
   }

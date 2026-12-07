@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "code": "MGT00370-L",
   "excluded": [
     {
@@ -88,9 +88,9 @@
       "url": "https://www.ebay.de/itm/334672238284"
     }
   ],
-  "fx": "1 CAD = 5.4984 HKD, 1 GBP = 10.2577 HKD, 1 USD = 7.8287 HKD, 1 ZAR = 0.45051 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
+  "fx": "1 CAD = 5.5046 HKD, 1 GBP = 10.1755 HKD, 1 USD = 7.8341 HKD, 1 ZAR = 0.44966 HKD (XE mid-market, 5 Dec 2026 close — latest on 7 Dec 2026)",
   "name": "Pagani Zonda HP Barchetta Blue Tricolore (LHD)",
-  "notes": "Re-checked 30 Nov: Horizon Diecast still C$14.99, sold out. Debenhams, J-Toys Hobby and VAG Cafe were not re-opened this week. eBay DE item 196560771112 now shows a different car (MGT00432-L), and eBay DE item 334672238284 is a MiJo-exclusive listing; both stay excluded. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
+  "notes": "Re-checked 7 Dec: Horizon Diecast and VAG Cafe only returned cached copies, so no row was re-verified this week; Debenhams and J-Toys Hobby did not open. eBay DE item 196560771112 shows a different car (MGT00432-L) and item 334672238284 is a MiJo listing; both stay excluded. HKD re-converted at XE's 5 Dec close (latest available on 7 Dec). Pages can only be opened after they surface in a web search, and some fetches now return an old cached copy; cached copies were not counted, so rows marked 'not re-opened' keep their last verified price and status.",
   "photo": {
     "caption": "Mini GT prototype photo, LHD (no box photo found)",
     "id": "3561690b8072e638b1e0cf79ec6315ae",
@@ -100,42 +100,42 @@
     "url": "/_blob/3561690b8072e638b1e0cf79ec6315ae"
   },
   "resale": [],
-  "resaleNote": "Re-checked 30 Nov. Retail note: Debenhams lists the code as MGT00370L (no hyphen) and J-Toys Hobby as MGT00370-LHD; both titles/codes state LHD, so they are counted as -L. No resale listing with the exact code could be opened; the eBay US listing (mydiecastworld, US$29.99, active on 23 Nov) shows MGT00370 with no suffix, and eBay DE, Carousell HK and RCMart HK pages could not be read.",
+  "resaleNote": "Re-checked 7 Dec. Retail note: Debenhams lists the code as MGT00370L (no hyphen) and J-Toys Hobby as MGT00370-LHD; both titles/codes state LHD, so they are counted as -L. No resale listing with the exact code could be opened; the eBay US listing (mydiecastworld, US$29.99, active on 23 Nov) shows MGT00370 with no suffix, and eBay DE, Carousell HK and RCMart HK pages could not be read.",
   "resaleRange": null,
   "retail": [
     {
-      "hkd": 82.42,
+      "hkd": 82.51,
       "price": "C$14.99",
       "shop": "Horizon Diecast (CA)",
-      "status": "Sold out",
+      "status": "Sold out — not re-opened 7 Dec (last checked 30 Nov)",
       "url": "https://horizondiecast.com/products/mini-gt-1-64-pagani-zonda-hp-barchetta-blue-tricolor-lhd-mgt00370-l"
     },
     {
-      "hkd": 174.28,
+      "hkd": 172.88,
       "price": "£16.99",
       "shop": "Debenhams marketplace, seller Mcslots (UK) — listed as MGT00370L, LHD",
-      "status": "Out of stock — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Out of stock — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.debenhams.com/product/mini-gt-pagani-zonda-hp-barchetta-blue-tricolore-lhd-1-64-scale-mini-gt-mgt00370l_p-5ae0c6b4-9551-469b-896f-7ddc6d31b486"
     },
     {
-      "hkd": 234.78,
+      "hkd": 234.95,
       "price": "US$29.99",
       "shop": "J-Toys Hobby (US) — listed as MGT00370-LHD",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.j-toys-hobby.com/products/mini-gt-370-pagani-zonda-hp-barchetta-blue-tricolore"
     },
     {
-      "hkd": 103.62,
+      "hkd": 103.42,
       "price": "R 230.00",
       "shop": "VAG Cafe (South Africa)",
-      "status": "Out of stock — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Out of stock — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.vagcafe.com/product/mini-gt-pagani-zonda-hp-barchetta-blue-tricolor/"
     }
   ],
   "retailClose": [],
   "retailRange": {
-    "high": 234.78,
+    "high": 234.95,
     "label": "4 shops, none in stock",
-    "low": 82.42
+    "low": 82.51
   }
 }

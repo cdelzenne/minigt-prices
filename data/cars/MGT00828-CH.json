@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "code": "MGT00828-CH",
   "excluded": [
     {
@@ -28,9 +28,9 @@
       "url": "https://www.ebay.de/p/17084603829"
     }
   ],
-  "fx": "1 CAD = 5.4984 HKD, 1 EUR = 8.5634 HKD, 1 AUD = 5.2025 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
+  "fx": "1 CAD = 5.5046 HKD, 1 EUR = 8.4830 HKD, 1 AUD = 5.1572 HKD (XE mid-market, 5 Dec 2026 close — latest on 7 Dec 2026)",
   "name": "McLaren 720S LB★Works Gem Red (-CH version)",
-  "notes": "Re-checked 30 Nov: Horizon Diecast (MGT00828, C$13.99) still sold out; the other three close-match pages were not re-opened this week. No retail listing for MGT00828-CH found. One eBay seller (ships via SpeedPAK) labels paper-box LHD cars with a -CH MPN (seen on MGT00777-CH and MGT00775-CH listings), but no MGT00828-CH listing from them was found. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
+  "notes": "Re-checked 7 Dec: Auto Miniature 54 (MGT00828, €16.95) still shows Add to cart with no stock indicator; Horizon Diecast only returned a cached copy. Borges & Idea and Hobbyco were not re-opened. No retail listing for MGT00828-CH found. HKD re-converted at XE's 5 Dec close (latest available on 7 Dec). Pages can only be opened after they surface in a web search, and some fetches now return an old cached copy; cached copies were not counted, so rows marked 'not re-opened' keep their last verified price and status.",
   "photo": {
     "caption": "Mini GT prototype photo, LHD (no -CH or box photo found)",
     "id": "156323e41d76c1f2bb955245b84be75f",
@@ -40,36 +40,36 @@
     "url": "/_blob/156323e41d76c1f2bb955245b84be75f"
   },
   "resale": [],
-  "resaleNote": "Re-checked 30 Nov treating -CH as a regular catalogue suffix (not chase). No shop or resale listing showing MGT00828-CH was found. The listings found carry MGT00828, -L, -R or no code. eBay DE item pages could not be opened.",
+  "resaleNote": "Re-checked 7 Dec treating -CH as a regular catalogue suffix (not chase). No shop or resale listing showing MGT00828-CH was found. The listings found carry MGT00828, -L, -R or no code. eBay DE item pages could not be opened.",
   "resaleRange": null,
   "retail": [],
   "retailClose": [
     {
-      "hkd": 76.92,
+      "hkd": 77.01,
       "price": "C$13.99",
       "shop": "Horizon Diecast (CA) — MGT00828",
-      "status": "Sold out",
+      "status": "Sold out — not re-opened 7 Dec (last checked 30 Nov)",
       "url": "https://horizondiecast.com/products/preorderminigt-1-64-mclaren-720s-lb-works-gem-red"
     },
     {
-      "hkd": 145.15,
+      "hkd": 143.79,
       "price": "€16.95",
       "shop": "Auto Miniature 54 (FR) — MGT00828",
-      "status": "Add to cart shown (no explicit stock indicator) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Add to cart shown (no explicit stock indicator)",
       "url": "https://www.autominiature54.com/en/1-64/22780-mclaren-720s-lb-works-gem-red-mgt00828-mini-gt.html"
     },
     {
-      "hkd": 127.59,
+      "hkd": 126.4,
       "price": "€14.90",
       "shop": "Borges & Idea (PT) — MGT00828-L",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://borgeseidea.com/en-en/products/mclaren-720s-lb-works-gem-red"
     },
     {
-      "hkd": 130.01,
+      "hkd": 128.88,
       "price": "A$24.99",
       "shop": "Hobbyco (AU) — MGT00828R",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.hobbyco.com.au/products/1-64-mclaren-720s-lb-works-gem-red"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "code": "MGT01301-BLC",
   "excluded": [
     {
@@ -36,11 +36,16 @@
       "label": "JR Collectibles (CZ), Mustang GTD Spirit of America 2025, 385,00 Kč, sold out",
       "reason": "different model: MGT01097-L (Spirit of America), not the America 250 blister",
       "url": "https://jrcollectibles.eu/products/pre-order-mini-gt-ford-mustang-gtd-spirit-of-america-2025"
+    },
+    {
+      "label": "eBay US chase-titled listings seen on eBay search pages 7 Dec: US$79.99 + US$6.24 shipping (10 watching); US$69.99 or best offer + US$3.75 ('last one'); US$79.99 or best offer + US$3.75; auction 'Chase FORD MUSTANG GTD AMERICA 250 MGT01301' at US$15.50 (6 bids)",
+      "reason": "seen only on eBay search/browse pages; item pages not opened, so price and listing details are unverified",
+      "url": "https://www.ebay.com/shop/chase-mustang?_nkw=chase+mustang"
     }
   ],
-  "fx": "1 USD = 7.8287 HKD, 1 MYR = 1.9000 HKD, 1 EUR = 8.5634 HKD, 1 AUD = 5.2025 HKD, 1 GBP = 10.2577 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
+  "fx": "1 USD = 7.8341 HKD, 1 MYR = 1.8706 HKD, 1 EUR = 8.4830 HKD, 1 AUD = 5.1572 HKD, 1 GBP = 10.1755 HKD (XE mid-market, 5 Dec 2026 close — latest on 7 Dec 2026)",
   "name": "Ford Mustang GTD America 250, USA Exclusive (MiJo blister) — Chase",
-  "notes": "Chase confirmed by the owner. Chase cars aren't sold on their own at retail, so the retail figure is a close match from the regular blister versions of the same car. Re-checked 30 Nov: JL Hobby (MYR 80, in stock), Little Bolide (€20.76 special offer, in stock) and Model Car World (€24.95, add to cart, 3-5 workdays) re-opened and unchanged. The other US, AU and UK close-match pages were not re-opened; Big Boy Studio UK still carries its 25 Oct price. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
+  "notes": "Chase confirmed by the owner. Chase cars aren't sold on their own at retail, so the retail figure is a close match from the regular blister versions of the same car. Re-checked 7 Dec: Little Bolide's special offer has ended (now €25.95, in stock); JL Hobby (MYR 80, in stock), Model Car World (€24.95, add to cart) and GT Hobby Store (US$17.99 pre-order) unchanged; Diecast Talk and Downskale sold out. GT Hobby Store's page also offers a 'Chase' packaging option (image labelled MGT01301-BL-CHASE) with no separate price shown — not counted pending the owner's decision. HKD re-converted at XE's 5 Dec close (latest available on 7 Dec). Pages can only be opened after they surface in a web search, and some fetches now return an old cached copy; cached copies were not counted, so rows marked 'not re-opened' keep their last verified price and status.",
   "photo": {
     "caption": "Blister pack, from the chase listing",
     "id": "1b1dbf2f1971f20d24001011db589536",
@@ -51,79 +56,79 @@
   },
   "resale": [
     {
-      "hkd": 391.44,
+      "hkd": 391.71,
       "price": "US$50.00",
       "shop": "More Than Diecast (US), titled CHASE, SKU MGT01301",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out",
       "url": "https://morethandiecast.com/products/mini-gt-ford-mustang-gtd-america-250"
     },
     {
-      "hkd": 547.93,
+      "hkd": 548.31,
       "price": "US$69.99 (free shipping)",
       "shop": "eBay US, titled Chase!, MPN MGT01301, new",
-      "status": "Active, 4 available (11 sold) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Active, 4 available (11 sold) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.ebay.com/itm/278267813011"
     }
   ],
-  "resaleNote": "At the owner's request, listings titled as the chase of MGT01301 are counted even though they show only MGT01301, not the -BLC suffix. eBay figure is an asking price. Neither listing could be re-opened on 30 Nov (More Than Diecast sold out at US$50.00 and eBay US US$69.99, 4 available, 11 sold, as of 23 Nov); no new chase-titled listing found.",
+  "resaleNote": "At the owner's request, listings titled as the chase of MGT01301 are counted even though they show only MGT01301, not the -BLC suffix. eBay figure is an asking price. Re-checked 7 Dec: More Than Diecast still sold out at US$50.00. The eBay US listing (US$69.99, 4 available on 23 Nov) could not be re-opened. eBay search pages now show more chase-titled listings (US$79.99 + US$6.24 shipping; US$69.99 + US$3.75 'last one'; an auction at US$15.50 with 6 bids), but none could be opened, so they are not counted.",
   "resaleRange": {
-    "high": 547.93,
+    "high": 548.31,
     "label": "2 chase-titled listings (More Than Diecast sold-out price, eBay US asking price)",
-    "low": 391.44
+    "low": 391.71
   },
   "retail": [],
   "retailClose": [
     {
-      "hkd": 140.84,
+      "hkd": 140.94,
       "price": "US$17.99",
       "shop": "Diecast Talk (US) — MGT01301-BL, regular blister",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out",
       "url": "https://shopdiecasttalk.com/products/mini-gt-1-64-ford-mustang-gtd-america-250-usa-exclusive-lhd-limited-edition-mijo-exclusives"
     },
     {
-      "hkd": 140.84,
+      "hkd": 140.94,
       "price": "US$17.99",
       "shop": "Downskale (US) — MGT01301-BL, regular blister",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out (price shown in AED for our region; US$17.99 kept)",
       "url": "https://downskale.com/products/mini-gt-ford-mustang-gtd-america-250-usa-exclusive-lhd-limited-edition-mijo-exclusives-blue-red-white"
     },
     {
-      "hkd": 140.84,
+      "hkd": 140.94,
       "price": "US$17.99",
       "shop": "GT Hobby Store (US) — MGT01301-BL, regular blister",
-      "status": "Pre-order, add to cart (expected July 2026) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Pre-order, add to cart (expected July 2026)",
       "url": "https://gthobbystore.us/products/mini-gt-1-64-ford-mustang-gtd-america-250-usa-exclusive-lhd-limited-edition"
     },
     {
-      "hkd": 152.0,
+      "hkd": 149.64,
       "price": "MYR 80.00",
       "shop": "JL Hobby (MY) — MGT01301-BL, regular blister",
       "status": "In stock",
       "url": "https://jlhobbymy.com/item/Mini-GT-164-Ford-Mustang-GTD-America-250/6271145266249728"
     },
     {
-      "hkd": 177.78,
-      "price": "€20.76 (special offer, was €25.95)",
+      "hkd": 220.13,
+      "price": "€25.95 (special offer ended; was €20.76)",
       "shop": "Little Bolide (FR) — MGT01301-BL, regular blister",
       "status": "In stock",
       "url": "https://en.littlebolide.com/mgt01301-bl/mini-gt-1-64-ford-mustang-gtd-america-250-2026/"
     },
     {
-      "hkd": 197.69,
+      "hkd": 195.97,
       "price": "A$38.00",
       "shop": "Relove Oxley (AU) — MGT01301-BL, regular blister, factory sealed",
-      "status": "Stock unclear (Sold out label, but page says 7 in stock; reduced to clear) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Stock unclear (Sold out label, but page says 7 in stock; reduced to clear) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://shop.reloveoxley.com/products/minigt-ford-mustang-gtd-america-250-164-scale"
     },
     {
-      "hkd": 205.05,
+      "hkd": 203.41,
       "price": "£19.99",
       "shop": "Big Boy Studio UK — MGT01301-BLCH",
-      "status": "Sold out — could not be re-opened 1 Nov, 8 Nov, 16 Nov, 23 Nov, 30 Nov; price from 25 Oct",
+      "status": "Sold out — could not be re-opened 1 Nov, 8 Nov, 16 Nov, 23 Nov, 30 Nov, 7 Dec; price from 25 Oct",
       "url": "https://www.bigboystudiouk.co.uk/products/mini-gt-1-64-ford-mustang-gtd-america-250-usa-exclusive-mgt01301-blch"
     },
     {
-      "hkd": 213.66,
+      "hkd": 211.65,
       "price": "€24.95",
       "shop": "Model Car World (DE) — MGT01301-BL, regular blister",
       "status": "Add to cart available, delivery 3-5 workdays",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "code": "MGT00639-R",
   "excluded": [
     {
@@ -108,9 +108,9 @@
       "url": "https://www.ebay.com/itm/198224316565"
     }
   ],
-  "fx": "1 GBP = 10.2577 HKD, 1 SGD = 6.0680 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
+  "fx": "1 GBP = 10.1755 HKD, 1 SGD = 6.0471 HKD (XE mid-market, 5 Dec 2026 close — latest on 7 Dec 2026)",
   "name": "Lamborghini LB-Silhouette WORKS Aventador GT EVO Yellow — Mini GT #639 (RHD)",
-  "notes": "Released as MGT00639-R (RHD), MGT00639-L (LHD) and MGT00639-MJ (Mijo Exclusives). Re-checked 30 Nov: Rainbow Railways still £11.50 and now shows Out of Stock (stock was not shown before). Sipokaz Mart (SG, S$38.90, SKU MGT00639-R) failed to open for the second week; row kept from 16 Nov. Modelmatic (SKU MGT00639, RHD) and Mini Toy Sensei (No.639, RHD) are excluded because no -R code is shown. The official minigt.tsm-models.com page blocks automated reading, so the identification rests on shop pages. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
+  "notes": "Released as MGT00639-R (RHD), MGT00639-L (LHD) and MGT00639-MJ (Mijo Exclusives). Re-checked 7 Dec: Rainbow Railways still £11.50 (was £13.49), Out of Stock. Sipokaz Mart (SG, S$38.90, SKU MGT00639-R) failed to open for the third week; row kept from 16 Nov. Modelmatic (SKU MGT00639, RHD) and Mini Toy Sensei (No.639, RHD) are excluded because no -R code is shown. HKD re-converted at XE's 5 Dec close (latest available on 7 Dec). Pages can only be opened after they surface in a web search, and some fetches now return an old cached copy; cached copies were not counted, so rows marked 'not re-opened' keep their last verified price and status.",
   "photo": {
     "caption": "Model (prototype sample, LHD version shown)",
     "id": "20a4132ffe7664803de0f08172fb5a4b",
@@ -120,28 +120,28 @@
     "url": "/_blob/20a4132ffe7664803de0f08172fb5a4b"
   },
   "resale": [],
-  "resaleNote": "No resale listing could be verified on 30 Nov. An eBay US #639 Yellow listing (US$40 + US$6, last one, still shown 23 Nov) shows no code suffix or drive side. An eBay US listing titled RHD, Carousell SG/PH listings (one titled chase) and several eBay DE results could not be opened.",
+  "resaleNote": "No resale listing could be verified on 7 Dec. An eBay US #639 Yellow listing (US$40 + US$6, last one, still shown 23 Nov) shows no code suffix or drive side. An eBay US listing titled RHD, Carousell SG/PH listings (one titled chase) and several eBay DE results could not be opened.",
   "resaleRange": null,
   "retail": [
     {
-      "hkd": 117.96,
+      "hkd": 117.02,
       "price": "£11.50",
       "shop": "Rainbow Railways (UK)",
       "status": "Out of stock",
       "url": "https://rainbowrailways.co.uk/product/minigt-mgt00639-r-lambourghini-lb-silhouette-aventador-gt-evo-yellow-rhd-164-scale/"
     },
     {
-      "hkd": 236.05,
+      "hkd": 235.23,
       "price": "S$38.90",
       "shop": "Sipokaz Mart (SG)",
-      "status": "Out of stock (as of 16 Nov) — could not be re-opened 23 Nov or 30 Nov",
+      "status": "Out of stock (as of 16 Nov) — could not be re-opened 23 Nov, 30 Nov or 7 Dec",
       "url": "https://www.sipokazmart.com/product-page/lamborghini-lb-silhouette-works-aventador-gt-evo-yellow"
     }
   ],
   "retailClose": [],
   "retailRange": {
-    "high": 236.05,
+    "high": 235.23,
     "label": "2 shops, none confirmed in stock",
-    "low": 117.96
+    "low": 117.02
   }
 }

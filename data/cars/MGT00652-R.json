@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "code": "MGT00652-R",
   "excluded": [
     {
@@ -31,11 +31,16 @@
       "label": "Reach.dog (Diecast 164 LLC), '#652' clamshell blister, $21.95",
       "reason": "no catalogue code or RHD shown (blister suggests -LB); bare '$' with no currency stated",
       "url": "https://reach.dog/shop/diecast-164-llc/products/mini-gt-lb-super-silhouette-nissan-silvia-s15-garuda-mizu-diecast"
+    },
+    {
+      "label": "Sipokaz Mart (SG), MGT00652-R-CHASE, S$120.00, 'Only 2 left in stock' (search result 7 Dec)",
+      "reason": "chase version (-CHASE), not the regular MGT00652-R; page not opened",
+      "url": "https://www.sipokazmart.com/product-page/nissan-lb-super-silhouette-s15-silvia-garuda-1"
     }
   ],
-  "fx": "1 CAD = 5.4984 HKD, 1 TWD = 0.23739 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
+  "fx": "1 CAD = 5.5046 HKD, 1 TWD = 0.23695 HKD (XE mid-market, 5 Dec 2026 close — latest on 7 Dec 2026)",
   "name": "Nissan Silvia S15 LB-Super Silhouette \"Garuda\" — Mini GT x MIZU Diecast (RHD)",
-  "notes": "Re-checked 30 Nov: Horizon Diecast still sold out at C$17.99 (MGT00652-R). The Yahoo Auctions Taiwan listing (NT$480, new, 6 available on 23 Nov) did not surface in search and was not re-opened. The Sunrich Japan row was dropped on 25 Oct (mail-order sales suspended). HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
+  "notes": "Re-checked 7 Dec: Horizon Diecast only returned a cached copy (last verified 30 Nov, C$17.99, sold out). The Yahoo Auctions Taiwan listing (NT$480, 6 available on 23 Nov) still did not surface. Sipokaz Mart lists MGT00652-R-CHASE at S$120 (chase, not counted). The Sunrich Japan row was dropped on 25 Oct. HKD re-converted at XE's 5 Dec close (latest available on 7 Dec). Pages can only be opened after they surface in a web search, and some fetches now return an old cached copy; cached copies were not counted, so rows marked 'not re-opened' keep their last verified price and status.",
   "photo": {
     "caption": "Mini GT prototype photo, RHD (no box photo found)",
     "id": "3dd7e1fa4977e75fb77780b35d8efc36",
@@ -45,28 +50,28 @@
     "url": "/_blob/3dd7e1fa4977e75fb77780b35d8efc36"
   },
   "resale": [],
-  "resaleNote": "No resale listing could be verified (re-checked 30 Nov). The eBay.de listing titled 'MGT00652-R' (item 266859065103) and eBay US item 266900171542 still could not be opened; the eBay catalogue page for the car is sold out with no price. The eBay 'Garuda CHASE' listings show no code or RHD, so they aren't counted.",
+  "resaleNote": "No resale listing could be verified (re-checked 7 Dec). The eBay.de listing titled 'MGT00652-R' (item 266859065103) and eBay US item 266900171542 still could not be opened; the eBay catalogue page for the car is sold out with no price. The eBay 'Garuda CHASE' listings show no code or RHD, so they aren't counted.",
   "resaleRange": null,
   "retail": [
     {
-      "hkd": 98.92,
+      "hkd": 99.03,
       "price": "C$17.99",
       "shop": "Horizon Diecast (CA)",
-      "status": "Sold out",
+      "status": "Sold out — not re-opened 7 Dec (last checked 30 Nov)",
       "url": "https://horizondiecast.com/products/mini-gt-x-mizu-1-64-nissan-lb-super-silhouette-s15-silvia-garuda-mgt00652-r-rhd"
     },
     {
-      "hkd": 113.95,
+      "hkd": 113.74,
       "price": "NT$480",
       "shop": "MASH via Yahoo Auctions Taiwan (listed as #652 RHD)",
-      "status": "In stock (6 available), new — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "In stock (6 available), new — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://tw.bid.yahoo.com/item/101555283065/index.md"
     }
   ],
   "retailClose": [],
   "retailRange": {
-    "high": 113.95,
+    "high": 113.74,
     "label": "2 shops, 1 in stock",
-    "low": 98.92
+    "low": 99.03
   }
 }

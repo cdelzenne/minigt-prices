@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "code": "MGT01143-L",
   "excluded": [
     {
@@ -51,11 +51,21 @@
       "label": "Raceland (DE), €109.00, sold out",
       "reason": "Truescale TSM430905, 1:43 scale, not the Mini GT 1:64",
       "url": "https://raceland.de/porsche-911-gt3-r-ao-racing-skeleton-rexy-petit-le-mans-imsa-2025/27-30905"
+    },
+    {
+      "label": "Skala64 (PL), MGT01143-L, 119.00 (category page 7 Dec)",
+      "reason": "seen only on a category listing; product page not opened, stock unknown",
+      "url": "https://www.skala64.pl/modele-imsa-1-64"
+    },
+    {
+      "label": "Anthony's Diecasts, '1:64 2025 IMSA Petit Le Mans -- #77 Skeleton Rexy Porsche 911 GT3 R -- Mini GT', A$24.00, sold out (collection page 7 Dec)",
+      "reason": "no catalogue code shown on the collection page; product page not opened",
+      "url": "https://anthonysdiecasts.com.au/collections/cars/brand_mini-gt"
     }
   ],
-  "fx": "1 USD = 7.8287 HKD, 1 CZK = 0.35053 HKD, 1 AUD = 5.2025 HKD, 1 GBP = 10.2577 HKD, 1 EUR = 8.5634 HKD, 1 PLN = 1.9165 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
+  "fx": "1 USD = 7.8341 HKD, 1 CZK = 0.34777 HKD, 1 AUD = 5.1572 HKD, 1 GBP = 10.1755 HKD, 1 EUR = 8.4830 HKD, 1 PLN = 1.9068 HKD (XE mid-market, 5 Dec 2026 close — latest on 7 Dec 2026)",
   "name": "Porsche 911 GT3 R #77 AO Racing \"Skeleton Rexy\" 2025 IMSA Petit Le Mans (LHD)",
-  "notes": "Re-checked 30 Nov: none of the 10 retail pages could be re-opened this week (they did not surface in domain-restricted searches, and the Anthony's Diecasts page returned an error), so all prices and statuses are carried from 23 Nov (Empik from 25 Oct). No shop clearly confirms the car in stock. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
+  "notes": "Re-checked 7 Dec: Borges e Idea (€29,90), LF Model Cars (€34,99) and Miniature Collectables (A$77.00) re-opened, all sold out. Anthony's Diecasts page still returns an error; the other rows are carried. New leads not counted: Skala64 lists MGT01143-L at 119.00 on a category page, and Anthony's shows an uncoded '2025 IMSA Petit Le Mans Skeleton Rexy' at A$24.00, sold out. No shop clearly confirms the car in stock. HKD re-converted at XE's 5 Dec close (latest available on 7 Dec). Pages can only be opened after they surface in a web search, and some fetches now return an old cached copy; cached copies were not counted, so rows marked 'not re-opened' keep their last verified price and status.",
   "photo": {
     "caption": "Mini GT prototype photo (no box photo found)",
     "id": "3e313fcc5bd7f1c0a68150a6685f7dea",
@@ -65,84 +75,84 @@
     "url": "/_blob/3e313fcc5bd7f1c0a68150a6685f7dea"
   },
   "resale": [],
-  "resaleNote": "Re-checked 30 Nov: no resale listing found showing the exact code MGT01143-L that could be opened. eBay listings found show MPN MGT01143 without the -L suffix, no code, or other AO Racing Porsche liveries (Roxy, Sebring); several eBay item pages could not be opened.",
+  "resaleNote": "Re-checked 7 Dec: no resale listing found showing the exact code MGT01143-L that could be opened. eBay listings found show MPN MGT01143 without the -L suffix, no code, or other AO Racing Porsche liveries (Roxy, Sebring); several eBay item pages could not be opened.",
   "resaleRange": null,
   "retail": [
     {
-      "hkd": 121.34,
+      "hkd": 121.43,
       "price": "US$15.50",
       "shop": "RC Cambodia (KH), MGT01143-L variant (page also offers -BL)",
-      "status": "Sold out (notify me) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out (notify me) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.rccambodia.com/products/minigt-porsche-911-carrera-rs-2-7-tangerine-with-black-livery-copy"
     },
     {
-      "hkd": 163.7,
+      "hkd": 162.41,
       "price": "467,00 Kč (shipping extra)",
       "shop": "JR Collectibles (CZ)",
-      "status": "Sold out (pre-order, ETA 30/04/2026) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out (pre-order, ETA 30/04/2026) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://jrcollectibles.eu/products/pre-order-mini-gt-porsche-911-992-gt3-r-77-gtd-pro-ao-racing-petit-le-mans-2025"
     },
     {
-      "hkd": 171.63,
+      "hkd": 170.14,
       "price": "A$32.99",
       "shop": "Hobbyco (AU), SKU MGT01143L",
-      "status": "Stock not shown ('Checking availability…', 'Notify me when available' button) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Stock not shown ('Checking availability…', 'Notify me when available' button) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.hobbyco.com.au/products/1-64-porsche-911-gt3-r-77-ao-racing-2025-imsa-petit-le-mans"
     },
     {
-      "hkd": 204.64,
+      "hkd": 203.0,
       "price": "£19.95",
       "shop": "Grand Prix Models (UK)",
-      "status": "Orderable, ships when in stock, delivery typically 4-6 weeks (page also shows an 'In stock, ready to ship' banner; inconsistent) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Orderable, ships when in stock, delivery typically 4-6 weeks (page also shows an 'In stock, ready to ship' banner; inconsistent) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.grandprixmodels.com/mgt01143-l-porsche-911-gt3r-39th-petit-le-mans-2025-77-ao-racing-halloween-rexy-164-gt-and-sports-car-racing.aspx"
     },
     {
-      "hkd": 208.05,
+      "hkd": 206.24,
       "price": "A$39.99",
       "shop": "Anthony's Diecasts (AU)",
-      "status": "Sold out (page stock display contradictory: 'Sold Out' plus 'Only -2 left!') — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out (page stock display contradictory: 'Sold Out' plus 'Only -2 left!') — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://anthonysdiecasts.com.au/products/pre-order-1-18-2025-imsa-petit-le-mans-77-skeleton-rexy-porsche-911-gt3-r-992-mini-gt"
     },
     {
-      "hkd": 256.05,
+      "hkd": 253.64,
       "price": "€29,90",
       "shop": "Borges e Idea (EU)",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out",
       "url": "https://borgeseidea.com/en-en/products/skeleton-rexy-porsche-911-gt3-r-77-ao-racing-2025-imsa-petit-le-mans-mini-gt-scala-1-64-mgt01143-l"
     },
     {
-      "hkd": 269.11,
+      "hkd": 267.76,
       "price": "140.42 zł",
       "shop": "Empik marketplace, seller Skala64 (PL)",
-      "status": "Available (dispatch in 1 business day) — could not be re-opened 1 Nov, 8 Nov, 16 Nov, 23 Nov, 30 Nov; price from 25 Oct",
+      "status": "Available (dispatch in 1 business day) — could not be re-opened 1 Nov, 8 Nov, 16 Nov, 23 Nov, 30 Nov, 7 Dec; price from 25 Oct",
       "url": "https://www.empik.com/mini-gt-porsche-911-gt3-r-77-rexy-skeleton-2-1-64-01143-l-mini-gt,p1771981916,zabawki-p"
     },
     {
-      "hkd": 289.66,
+      "hkd": 289.86,
       "price": "US$37.00 (duties incl.)",
       "shop": "1:64 Specialist (IT)",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.1-64specialist.com/en-ddp/products/skeleton-rexy-porsche-911-gt3-r-77-ao-racing-2025-imsa-petit-le-mans-mini-gt-1-64-scale-mgt01143-l"
     },
     {
-      "hkd": 299.63,
+      "hkd": 296.82,
       "price": "€34.99",
       "shop": "LF Model Cars (EU)",
-      "status": "Sold out (out of stock) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out (out of stock)",
       "url": "https://www.lfmodelcars.com/en-eu/products/mini-gt-porsche-911-gt3-r-skeleton-rexy-164-mgt01143-l"
     },
     {
-      "hkd": 400.59,
+      "hkd": 397.11,
       "price": "A$77.00",
       "shop": "Miniature Collectables (AU), titled 'Rawr'",
-      "status": "Sold out (pre-order, release end March 2026) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out (pre-order, release end March 2026)",
       "url": "https://www.miniaturecollectables.au/products/porsche-911-gt3-r-77-ao-racing-2025-imsa-petit-le-mans-mgt01143-l"
     }
   ],
   "retailClose": [],
   "retailRange": {
-    "high": 400.59,
+    "high": 397.11,
     "label": "10 shops, none clearly confirmed in stock (carried from 23 Nov)",
-    "low": 121.34
+    "low": 121.43
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "code": "MGT01083-L",
   "excluded": [
     {
@@ -58,9 +58,9 @@
       "url": "https://www.superherotoystore.com/collections/new-products/products/mclaren-720-s-lb-works-the-boring-concept-1-64-scale-die-cast-car-by-mini-gt-in-india"
     }
   ],
-  "fx": "1 PLN = 1.9165 HKD, 1 AUD = 5.2025 HKD, 1 CZK = 0.35053 HKD, 1 USD = 7.8287 HKD, 1 EUR = 8.5634 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
+  "fx": "1 PLN = 1.9068 HKD, 1 AUD = 5.1572 HKD, 1 CZK = 0.34777 HKD, 1 USD = 7.8341 HKD, 1 EUR = 8.4830 HKD (XE mid-market, 5 Dec 2026 close — latest on 7 Dec 2026)",
   "name": "McLaren 720S LB★Works \"The Boring Concept\" (LHD)",
-  "notes": "Re-checked 30 Nov: Skala64 still 69.00 zł with add to cart (the only in-stock shop); Hobbyco (A$31.99) and Anthony's Diecasts (A$27.99) still sold out. Metro Hobbies, JR Collectibles and 1:64 Specialist were not re-opened this week. No new exact-code listings found. HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
+  "notes": "Re-checked 7 Dec: Skala64 69.00 zł with add to cart (the only in-stock shop); Metro Hobbies A$27.99 pre-order; Anthony's Diecasts (A$27.99) and 1:64 Specialist (US$21.00) sold out. JR Collectibles not re-opened. No new exact-code listings found. HKD re-converted at XE's 5 Dec close (latest available on 7 Dec). Pages can only be opened after they surface in a web search, and some fetches now return an old cached copy; cached copies were not counted, so rows marked 'not re-opened' keep their last verified price and status.",
   "photo": {
     "caption": "Box and car",
     "id": "4eeb4771b6e70c04910ce8309db54524",
@@ -71,74 +71,74 @@
   },
   "resale": [
     {
-      "hkd": 162.28,
+      "hkd": 160.75,
       "price": "EUR 18,95",
       "shop": "eBay DE (commercial seller, new in box, MGT01083-L)",
-      "status": "Active listing, Buy It Now (+EUR 12,50 shipping) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Active listing, Buy It Now (+EUR 12,50 shipping) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.ebay.de/itm/376985797426"
     },
     {
-      "hkd": 175.55,
+      "hkd": 173.9,
       "price": "EUR 20,50",
       "shop": "eBay DE (commercial seller, new - other, MPN MGT01083-L)",
-      "status": "Active listing, Buy It Now, 6 available, 3 sold (+EUR 36,00 shipping to US) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Active listing, Buy It Now, 6 available, 3 sold (+EUR 36,00 shipping to US) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.ebay.de/itm/198321203604"
     }
   ],
-  "resaleNote": "Two eBay DE listings from commercial sellers showed the exact code MGT01083-L on 23 Nov (asking prices, not sales; shipping not included); they could not be re-opened on 30 Nov. Other eBay listings show only 1083 / MGT01083 / blister without the -L suffix and are not counted.",
+  "resaleNote": "Two eBay DE listings from commercial sellers showed the exact code MGT01083-L on 23 Nov (asking prices, not sales; shipping not included); they could not be re-opened on 30 Nov or 7 Dec. Other eBay listings show only 1083 / MGT01083 / blister without the -L suffix and are not counted.",
   "resaleRange": {
-    "high": 175.55,
+    "high": 173.9,
     "label": "2 listings, eBay DE asking prices",
-    "low": 162.28
+    "low": 160.75
   },
   "retail": [
     {
-      "hkd": 132.24,
+      "hkd": 131.57,
       "price": "69.00 zł",
       "shop": "Skala64 (PL)",
       "status": "Add to cart available",
       "url": "https://www.skala64.pl/MINI-GT-McLaren-720S-LB-Works-The-Boring-Concept-LHD-MGT01083-L-MiniGT-p1146"
     },
     {
-      "hkd": 145.62,
+      "hkd": 144.35,
       "price": "A$27.99",
       "shop": "Metro Hobbies (AU)",
-      "status": "Pre-order, stock not shown — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Pre-order, stock not shown",
       "url": "https://www.metrohobbies.com.au/products/mini-gt-mgt01083-l-1-64-mclaren-720s-lb-works-the-boring-concept"
     },
     {
-      "hkd": 145.62,
+      "hkd": 144.35,
       "price": "A$27.99",
       "shop": "Anthony's Diecasts (AU)",
       "status": "Sold out ('Only 0 left!')",
       "url": "https://anthonysdiecasts.com.au/products/1-64-mclaren-720s-lb-works-the-boring-concept-mini-gt-mgt01083"
     },
     {
-      "hkd": 155.28,
+      "hkd": 154.06,
       "price": "443,00 Kč (shipping extra)",
       "shop": "JR Collectibles (CZ)",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://jrcollectibles.eu/cs/products/mini-gt-mclaren-720s-lb-works-the-boring-concept-2024"
     },
     {
-      "hkd": 164.4,
+      "hkd": 164.52,
       "price": "US$21.00 (duties incl.)",
       "shop": "1:64 Specialist (IT)",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out",
       "url": "https://www.1-64specialist.com/en-ddp/products/mclaren-720s-lb-works-the-boring-concept-2024-1-64-scale-mgt01083-l"
     },
     {
-      "hkd": 166.43,
+      "hkd": 164.98,
       "price": "A$31.99",
       "shop": "Hobbyco (AU), SKU shown as MGT01083L, title says LHD",
-      "status": "Sold out (notify me when available)",
+      "status": "Sold out (notify me when available) — not re-opened 7 Dec (last checked 30 Nov)",
       "url": "https://www.hobbyco.com.au/products/1-64-mclaren-720s-lb-works-the-boring-concept-lhd"
     }
   ],
   "retailClose": [],
   "retailRange": {
-    "high": 166.43,
+    "high": 164.98,
     "label": "6 shops, 1 in stock, 1 pre-order",
-    "low": 132.24
+    "low": 131.57
   }
 }

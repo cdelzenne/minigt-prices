@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-07",
   "code": "MGT00777-MJ",
   "excluded": [
     {
@@ -53,9 +53,9 @@
       "url": "https://www.ebay.de/itm/396357724003"
     }
   ],
-  "fx": "1 USD = 7.8287 HKD, 1 CAD = 5.4984 HKD, 1 LKR = 0.02351 HKD (XE mid-market, 27 Nov 2026 close — latest on 30 Nov 2026)",
+  "fx": "1 USD = 7.8341 HKD, 1 CAD = 5.5046 HKD, 1 LKR = 0.02353 HKD (XE mid-market, 5 Dec 2026 close — latest on 7 Dec 2026)",
   "name": "McLaren 720S LB★Works Black — MiJo Exclusives (blister)",
-  "notes": "Re-checked 30 Nov: Model Cars Houston (SKU MGT00777-MJ, US$19.99) still sold out. Ubuy Sri Lanka (MPN MGT00777-MJ, LKR 8,491, in stock with 12 left on 23 Nov) and Carbro MC did not surface in search and were not re-opened; the M&J Toys page still could not be opened (price from 1 Nov). HKD re-converted at XE's 27 Nov close (latest available on 30 Nov). Shop pages can now only be opened after they surface in a web search, so rows marked 'not re-opened 30 Nov' keep their 23 Nov price and status.",
+  "notes": "Re-checked 7 Dec: Model Cars Houston (US$19.99) and Carbro MC (C$17.99) both still show SKU MGT00777-MJ, sold out. Ubuy Sri Lanka (in stock on 23 Nov) did not surface in search; M&J Toys still could not be opened (price from 1 Nov). HKD re-converted at XE's 5 Dec close (latest available on 7 Dec). Pages can only be opened after they surface in a web search, and some fetches now return an old cached copy; cached copies were not counted, so rows marked 'not re-opened' keep their last verified price and status.",
   "photo": {
     "caption": "MiJo Exclusives promo image (no blister photo found)",
     "id": "5ed1527343ec8e434eb2de15aa3bc1dc",
@@ -66,53 +66,53 @@
   },
   "resale": [
     {
-      "hkd": 195.56,
+      "hkd": 195.7,
       "price": "US$24.98 + US$5.99 shipping",
       "shop": "eBay US (seller in New York)",
-      "status": "Active, new, 10+ available (23 sold) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Active, new, 10+ available (23 sold) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.ebay.com/itm/297646171314"
     }
   ],
-  "resaleNote": "One eBay listing shows the exact code MGT00777-MJ (new, US$24.98 each plus US$5.99 shipping, more than 10 available, 23 sold on 23 Nov); it could not be re-opened on 30 Nov. Shipping is not included in the HKD figure. Other eBay listings of #777 show MGT00777, MGT00777-CH or no code, and the car also exists in regular LHD/RHD boxes and a chase, so they can't be matched to the MiJo version.",
+  "resaleNote": "One eBay listing shows the exact code MGT00777-MJ (new, US$24.98 each plus US$5.99 shipping, more than 10 available, 23 sold on 23 Nov); it could not be re-opened on 30 Nov or 7 Dec. Shipping is not included in the HKD figure. Other eBay listings of #777 show MGT00777, MGT00777-CH or no code, and the car also exists in regular LHD/RHD boxes and a chase, so they can't be matched to the MiJo version.",
   "resaleRange": {
-    "high": 195.56,
+    "high": 195.7,
     "label": "1 listing, eBay asking price",
-    "low": 195.56
+    "low": 195.7
   },
   "retail": [
     {
-      "hkd": 101.69,
+      "hkd": 101.77,
       "price": "US$12.99",
       "shop": "M&J Toys (US distributor, MSRP)",
-      "status": "Out of stock (preorders sold) — could not be re-opened 8, 16, 23 or 30 Nov; price from 1 Nov",
+      "status": "Out of stock (preorders sold) — could not be re-opened 8, 16, 23, 30 Nov or 7 Dec; price from 1 Nov",
       "url": "https://www.mjtoysinc.com/product/preorder-mini-gt-164-mclaren-720s-lb%E2%98%85works-black-mijo-exclusives/"
     },
     {
-      "hkd": 156.5,
+      "hkd": 156.6,
       "price": "US$19.99",
       "shop": "Model Cars Houston (US)",
       "status": "Sold out",
       "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-mclaren-720s-lb-works-in-black"
     },
     {
-      "hkd": 98.92,
+      "hkd": 99.03,
       "price": "C$17.99",
       "shop": "Carbro MC (CA)",
-      "status": "Sold out — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "Sold out",
       "url": "https://www.carbromc.com/products/preorder-mini-gt-1-64-mclaren-720s-lb-works-black"
     },
     {
-      "hkd": 199.62,
+      "hkd": 199.79,
       "price": "LKR 8,491 (excl. shipping and customs)",
       "shop": "Ubuy Sri Lanka (imports from US store; MPN MGT00777-MJ, title 'MiJo Exclusives ... MGT00777')",
-      "status": "In stock (12 left) — not re-opened 30 Nov (last checked 23 Nov)",
+      "status": "In stock (12 left) — not re-opened 30 Nov or 7 Dec (last checked 23 Nov)",
       "url": "https://www.ubuy.com.lk/en/product/QPVM1SSF4-x-mijo-exclusives-1-64-720s-lb-works-black-left-handle-finished-product-mgt00777"
     }
   ],
   "retailClose": [],
   "retailRange": {
-    "high": 199.62,
+    "high": 199.79,
     "label": "4 shops, 1 in stock",
-    "low": 98.92
+    "low": 99.03
   }
 }
